@@ -95,8 +95,13 @@ export function useDocumentSeo({ route, isPrivatePanel, isNotFound }: DocumentSe
     upsertMeta('property', 'og:description', route.description);
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:image', routeImage);
-    upsertMeta('property', 'og:image:width', '1200');
-    upsertMeta('property', 'og:image:height', '630');
+    if (routeImage === SEO_SITE.ogImage) {
+      upsertMeta('property', 'og:image:width', '1024');
+      upsertMeta('property', 'og:image:height', '768');
+    } else {
+      document.head.querySelector('meta[property="og:image:width"]')?.remove();
+      document.head.querySelector('meta[property="og:image:height"]')?.remove();
+    }
     upsertMeta('property', 'og:image:alt', routeImageAlt);
 
     upsertMeta('name', 'twitter:card', 'summary_large_image');

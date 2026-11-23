@@ -133,9 +133,26 @@ User-agent: Google-Extended
 Allow: /
 ${privateDisallow}
 
+User-agent: Applebot
+Allow: /
+${privateDisallow}
+
+User-agent: DuckDuckBot
+Allow: /
+${privateDisallow}
+
+User-agent: Yandex
+Allow: /
+${privateDisallow}
+
+User-agent: Claude-Web
+Allow: /
+${privateDisallow}
+
 Sitemap: ${CANONICAL_DOMAIN}/sitemap.xml
 # LLMs & GEO Context: ${CANONICAL_DOMAIN}/llms.txt
 # Extended Reference: ${CANONICAL_DOMAIN}/llms-full.txt
+# Entity JSON-LD: ${CANONICAL_DOMAIN}/entity.jsonld
 `;
 }
 
@@ -151,8 +168,22 @@ function generateEntityJsonLd() {
 }
 
 function generateLlmsTxt() {
-  const pageLinks = routes
+  const mainPageLinks = routes
+    .filter((r) => !r.parentPath)
     .map((r) => `- [${r.navLabel}](${buildAbsoluteUrl(r.path)}): ${r.description}`)
+    .join('\n');
+
+  const serviceLinks = routes
+    .filter((r) => r.kind === 'service')
+    .map((r) => `- [${r.navLabel}](${buildAbsoluteUrl(r.path)}): ${r.description}`)
+    .join('\n');
+
+  const projectLinks = routes
+    .filter((r) => r.kind === 'project')
+    .map((r) => {
+      const meta = [r.location, r.statusLabel].filter(Boolean).join(' · ');
+      return `- [${r.navLabel}${meta ? ` (${meta})` : ''}](${buildAbsoluteUrl(r.path)}): ${r.description}`;
+    })
     .join('\n');
 
   const serviceAreasText = (site.geo?.serviceAreas || ['Adana', 'Çukurova', 'Türkiye']).join(', ');
@@ -172,14 +203,14 @@ function generateLlmsTxt() {
 - **Tek Telefon & WhatsApp:** ${site.phoneDisplay} (${site.whatsappUrl})
 - **E-Posta:** ${site.email}
 
-## Öne Çıkan Tamamlanan Referans Projeler
-- **Ceyhan Ulus Sağlık Ocağı Yapımı (Ceyhan / ADANA):** T.C. Sağlık Bakanlığı / Adana İl Sağlık Müdürlüğü için 1.850 m² anahtar teslim aile sağlığı merkezi ve sağlık ocağı kompleksi.
-- **Yüreğir Diş Hastanesi Tretuar ve Onarım Yapımı (Yüreğir / ADANA):** Yüreğir Ağız ve Diş Sağlığı Hastanesi 4.200 m² saha tretuar kaplama, ambulans yolu, drenaj ve çevre onarım işleri.
-- **Yüreğir Geçitli Cumhuriyet Sağlık Ocağı Tadilatı (Yüreğir / ADANA):** Aile sağlığı merkezi ve sağlık ocağı binasının kapsamlı iç-dış tadilat, tesisat ve modernizasyon projesi.
-- **52 Adet Kızıldere Deprem Konutları İnşaatı (Kızıldere / ADANA):** Radye temel, C35 betonarme ve TBDY 2018 standartlarıyla 52 adet bağımsız afet ve deprem konutunun anahtar teslimi.
+## Ana Sayfalar
+${mainPageLinks}
 
-## Sayfalar
-${pageLinks}
+## 15 Mühendislik ve Müteahhitlik Disiplini
+${serviceLinks}
+
+## Tamamlanan & Devam Eden Referans Projeler
+${projectLinks}
 
 ## Kaynak Dosyalar
 - [XML Site Haritası](${CANONICAL_DOMAIN}/sitemap.xml)
@@ -194,6 +225,9 @@ function generateLlmsFullTxt() {
       const lines = [
         `### ${r.h1}`,
         `URL: ${buildAbsoluteUrl(r.path)}`,
+        ...(r.client ? [`Kurum / İşveren: ${r.client}`] : []),
+        ...(r.location ? [`Konum: ${r.location}`] : []),
+        ...(r.statusLabel ? [`Durum: ${r.statusLabel}`] : []),
         '',
         r.leadSummary,
         '',
@@ -267,8 +301,17 @@ function buildSemanticCrawlableBody(route) {
         .join('')}</ul></section>`
     : '';
 
+  const relatedRoutes = (route.relatedPaths || [])
+    .map((p) => routes.find((r) => r.path === p))
+    .filter(Boolean);
+  const relatedLinksHtml = relatedRoutes.length
+    ? `<section aria-label="İlgili Sayfalar"><h2>İlgili Hizmetler ve Projeler</h2><ul>${relatedRoutes
+        .map((rel) => `<li><a href="${escapeHtml(rel.path)}">${escapeHtml(rel.navLabel)}</a> — ${escapeHtml(rel.description)}</li>`)
+        .join('')}</ul></section>`
+    : '';
+
   const faqHtml =
-    route.id === 'home' && faqs?.length
+    (route.id === 'home' || route.id === 'hizmetler') && faqs?.length
       ? `<section aria-label="Sıkça Sorulan Sorular"><h2>Sıkça Sorulan Sorular</h2>${faqs
           .map((f) => `<article><h3>${escapeHtml(f.q)}</h3><p>${escapeHtml(f.a)}</p></article>`)
           .join('')}</section>`
@@ -277,7 +320,7 @@ function buildSemanticCrawlableBody(route) {
   return [
     '<div class="seo-prerender" style="max-width:960px;margin:0 auto;padding:32px 20px;font-family:system-ui,sans-serif;color:#e2e8f0;background:#030712;">',
     `<header><p><strong>${escapeHtml(site.legalName)}</strong> — ${escapeHtml(site.tagline)}</p><nav aria-label="Site Bağlantıları"><ul>${navLinks}</ul></nav></header>`,
-    `<main><article><p><strong>${escapeHtml(route.heroBadge)}</strong></p><h1>${escapeHtml(route.h1)}</h1><p>${escapeHtml(route.leadSummary)}</p>${highlightsHtml}${sectionsHtml}${childLinksHtml}${faqHtml}</article></main>`,
+    `<main><article><p><strong>${escapeHtml(route.heroBadge)}</strong></p><h1>${escapeHtml(route.h1)}</h1><p>${escapeHtml(route.leadSummary)}</p>${highlightsHtml}${sectionsHtml}${childLinksHtml}${relatedLinksHtml}${faqHtml}</article></main>`,
     `<footer><p>© ${new Date().getFullYear()} ${escapeHtml(site.legalName)} (${escapeHtml(CANONICAL_DOMAIN)}) | Adres: ${escapeHtml(site.address)} | Tel: ${escapeHtml(site.phoneDisplay)} | E-Posta: ${escapeHtml(site.email)}</p></footer>`,
     '</div>',
   ].join('');
@@ -288,6 +331,12 @@ function replaceMetaTag(html, attr, key, value) {
   const re = new RegExp(`<meta\\s+[^>]*${attr}="${escapedKey}"[^>]*\\/?>`, 'i');
   const tag = `<meta ${attr}="${key}" content="${escapeHtml(value)}" />`;
   return re.test(html) ? html.replace(re, tag) : html.replace('</head>', `    ${tag}\n  </head>`);
+}
+
+function removeMetaTag(html, attr, key) {
+  const escapedKey = key.replace('.', '\\.');
+  const re = new RegExp(`\\s*<meta\\s+[^>]*${attr}="${escapedKey}"[^>]*\\/?>`, 'ig');
+  return html.replace(re, '');
 }
 
 function replaceLinkTag(html, rel, href) {
@@ -314,6 +363,13 @@ function renderStaticHtmlForRoute(templateHtml, route) {
   html = replaceMetaTag(html, 'property', 'og:description', route.description);
   html = replaceMetaTag(html, 'property', 'og:url', canonicalUrl);
   html = replaceMetaTag(html, 'property', 'og:image', routeImage);
+  if (routeImage === site.ogImage) {
+    html = replaceMetaTag(html, 'property', 'og:image:width', '1024');
+    html = replaceMetaTag(html, 'property', 'og:image:height', '768');
+  } else {
+    html = removeMetaTag(html, 'property', 'og:image:width');
+    html = removeMetaTag(html, 'property', 'og:image:height');
+  }
   html = replaceMetaTag(html, 'property', 'og:image:alt', routeImageAlt);
 
   html = replaceMetaTag(html, 'name', 'twitter:title', route.title);

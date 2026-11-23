@@ -154,7 +154,15 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             <div className="text-xs text-slate-400 font-semibold">
               İşveren: <span className="text-slate-200">{project.client}</span>
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <Link
+                to={`/projeler/${project.id.replace(/^prj-/, '')}`}
+                onClick={onClose}
+                className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm px-5 py-3 rounded-xl border border-slate-600 transition"
+              >
+                <i className="fa-solid fa-up-right-from-square" />
+                <span>Proje Sayfasını Aç</span>
+              </Link>
               <Link
                 to="/iletisim"
                 onClick={onClose}

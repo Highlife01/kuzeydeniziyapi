@@ -51,7 +51,7 @@
       "id": "home",
       "path": "/",
       "navLabel": "Ana Sayfa",
-      "title": "Kuzey Deniz İnşaat | Güvenle Yükselen Modern Yapılar",
+      "title": "Kuzey Deniz İnşaat | Adana Kamu Müteahhitliği, Konut & Taahhüt",
       "description": "Kuzey Deniz İnşaat; Adana, Çukurova, Yüreğir ve Ceyhan genelinde kamu müteahhitliği, deprem konutları, sağlık tesisi yapımı, modern konut projeleri ve ticari plazalar. Tel & WhatsApp: +90 533 677 91 09",
       "keywords": "kuzey deniz inşaat, kuzeydenizinsaat, kamu müteahhitliği adana, deprem konutları, sağlık ocağı yapımı, adana inşaat firmaları, modern konut projeleri, ticari plaza, kentsel dönüşüm",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -101,9 +101,9 @@
       "priority": "0.85",
       "highlights": [
         "Resmi Unvan: Kuzeydeniz İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi",
+        "Vergi Dairesi / VKN: Ziyapaşa V.D. — 6010491372 (Kuruluş: 04/01/2017)",
         "Adres: Güzelyalı Mah. 81178 Sk. Yalı 2 Apt No: 6 İç Kapı No: 02, Çukurova / ADANA",
-        "Web: www.kuzeydenizinsaat.com.tr • E-Posta: info@kuzeydenizinsaat.com.tr",
-        "WhatsApp & Telefon: +90 533 677 91 09"
+        "Web: www.kuzeydenizinsaat.com.tr • E-Posta: info@kuzeydenizinsaat.com.tr"
       ],
       "sections": [
         {
@@ -130,7 +130,7 @@
       "h1": "Anahtar Teslim İnşaat, Kamu Taahhüt & Altyapı Çözümleri",
       "leadSummary": "4734 Sayılı Kamu İhale Kanunu kapsamındaki kamu müteahhitliğinden endüstriyel fabrikalara, bina ve konut inşaatlarından altyapı, enerji santralleri ve saha betonlarına kadar 15 ana mühendislik disiplininde hizmet veriyoruz.",
       "changefreq": "monthly",
-      "priority": "0.9",
+      "priority": "0.95",
       "highlights": [
         "Kamu Müteahhitliği & Taahhüt: 4734 Sayılı KİK, EKAP, afet konutları ve kamu binaları",
         "Bina, Konut & Endüstriyel Tesisler: C35/C40 betonarme, fabrika karkas ve plazalar",
@@ -161,10 +161,363 @@
       ]
     },
     {
+      "id": "srv-kamu-muteahhitligi",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/kamu-muteahhitligi",
+      "navLabel": "Kamu Müteahhitliği & Taahhüt",
+      "serviceType": "Kamu Müteahhitliği",
+      "title": "Kamu Müteahhitliği & Resmi Taahhüt (4734 KİK) | Kuzey Deniz İnşaat",
+      "description": "4734 Sayılı Kamu İhale Kanunu ve EKAP kapsamında kamu binaları, devlet hastaneleri, sağlık ocakları, okullar ve afet/deprem konutları anahtar teslim taahhüt hizmetleri.",
+      "keywords": "kamu müteahhitliği adana, 4734 kamu ihale müteahhidi, ekap taahhüt, sağlık ocağı yapımı, afet deprem konutu müteahhidi, kamu binası inşaatı",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
+      "image": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
+      "heroBadge": "Disiplin 01 • 28 İmalat Kalemi",
+      "h1": "Kamu Müteahhitliği & Resmi Taahhüt",
+      "leadSummary": "4734 Sayılı Kamu İhale Kanunu kapsamında kamu hizmet binaları, adliye, hastane, okul, afet ve deprem konutları anahtar teslim taahhütleri.",
+      "changefreq": "monthly",
+      "priority": "0.9",
+      "highlights": [
+        "4734 Sayılı KİK, EKAP & Tip Şartnamelere %100 Kurumsal Uyum",
+        "Kamu Binaları, Sağlık Ocakları, Afet & Deprem Konutları Anahtar Teslim",
+        "Geçici & Kesin Kabul Süreçlerinde Kusursuz Teknik Şantiye Yönetimi"
+      ],
+      "relatedPaths": [
+        "/projeler/ceyhan-ulus-saglik-ocagi",
+        "/projeler/yuregir-dis-hastanesi-tretuar",
+        "/projeler/gecitli-saglik-ocagi-tadilati",
+        "/projeler/kizildere-deprem-konutlari"
+      ]
+    },
+    {
+      "id": "srv-bina-konut",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/bina-konut",
+      "navLabel": "Bina & Konut İnşaatları",
+      "serviceType": "Konut ve Bina İnşaatı",
+      "title": "Bina & Konut İnşaatları — Rezidans, Villa, Apartman | Kuzey Deniz İnşaat",
+      "description": "Adana ve Çukurova'da TBDY 2018 uyumlu radye temelli konut, rezidans, toplu konut, villa ve kamu binası inşaatları.",
+      "keywords": "konut inşaatı adana, rezidans yapımı, villa inşaatı çukurova, toplu konut müteahhit, c40 betonarme",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/kizildere-deprem-konutlari/foto-1.jpg",
+      "image": "/images/projects/kizildere-deprem-konutlari/foto-1.jpg",
+      "heroBadge": "Disiplin 02 • 27 İmalat Kalemi",
+      "h1": "Bina & Konut İnşaatları",
+      "leadSummary": "Rezidans, toplu konut, lüks villa, apartman, otel, hastane ve iş merkezleri için anahtar teslim üst ve altyapı inşaat çözümleri.",
+      "changefreq": "monthly",
+      "priority": "0.85",
+      "highlights": [
+        "Akıllı Ev Otomasyonu, Yerden Isıtma & C35/C40 Betonarme Yapı",
+        "Radye Jeneral Temel & Bohçalama Su İzolasyonu",
+        "Mimari, Statik, Mekanik & Elektrik Entegre Projelendirme"
+      ],
+      "relatedPaths": [
+        "/projeler/kuzey-panorama",
+        "/projeler/kizildere-deprem-konutlari",
+        "/projeler/mavi-ufuk"
+      ]
+    },
+    {
+      "id": "srv-endustriyel",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/endustriyel",
+      "navLabel": "Endüstriyel İnşaatlar & Tesisler",
+      "serviceType": "Endüstriyel Tesis İnşaatı",
+      "title": "Endüstriyel Fabrika, Depo & OSB Tesis İnşaatları | Kuzey Deniz İnşaat",
+      "description": "Adana Hacı Sabancı OSB, Ceyhan OSB ve Mersin OSB'de anahtar teslim fabrika, antrepo, soğuk hava deposu ve ağır sanayi tesisi inşaatları.",
+      "keywords": "adana osb fabrika inşaatı, ceyhan osb müteahhit, antrepo depo yapımı, soğuk hava deposu inşaatı, ağır sanayi tesisi",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 03 • 17 İmalat Kalemi",
+      "h1": "Endüstriyel İnşaatlar & Tesisler",
+      "leadSummary": "OSB fabrika yapıları, ağır sanayi tesisleri, soğuk hava depoları, antrepo ve üretim hangarları için çelik & betonarme entegre çözümler.",
+      "changefreq": "monthly",
+      "priority": "0.85",
+      "highlights": [
+        "Ağır Yük Taşıyıcı Çelik Konstrüksiyon & Geniş Açıklıklı Karkas",
+        "OSB İmar, Yangın Yönetmeliği & ÇED Şartname Uyumu",
+        "Vibrasyonsuz Ağır Makine Kaide & Yüksek Mukavemetli Temel Betonları"
+      ],
+      "relatedPaths": ["/projeler/kuzey-yildizi"]
+    },
+    {
+      "id": "srv-altyapi",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/altyapi",
+      "navLabel": "Altyapı & Boru Hatları",
+      "serviceType": "Altyapı Mühendisliği",
+      "title": "Altyapı, Drenaj, Tretuar & Boru Hatları İnşaatı | Kuzey Deniz İnşaat",
+      "description": "İçme suyu, kanalizasyon, yağmur suyu drenaj hatları, tretuar, yol altyapısı ve doğalgaz/petrol boru hattı taahhütleri.",
+      "keywords": "altyapı müteahhidi adana, yağmur suyu drenaj hattı, içme suyu isale hattı, tretuar bordür yapımı",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
+      "image": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
+      "heroBadge": "Disiplin 04 • 24 İmalat Kalemi",
+      "h1": "Altyapı & Boru Hatları",
+      "leadSummary": "Otoyol, demiryolu, tünel, viyadük, içme suyu, doğalgaz ve petrol boru hatları için kesintisiz kazı ve altyapı mühendisliği.",
+      "changefreq": "monthly",
+      "priority": "0.85",
+      "highlights": [
+        "3D Lazer Eğimli Kazı & Milimetrik Boru Yataklama",
+        "İçme Suyu, Kanalizasyon & Yağmur Suyu Drenaj Şebekeleri",
+        "HDPE, Çelik & Koruge Boru Hatları Altyapı Mühendisliği"
+      ],
+      "relatedPaths": ["/projeler/yuregir-dis-hastanesi-tretuar"]
+    },
+    {
+      "id": "srv-saha-beton",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/saha-beton",
+      "navLabel": "Saha Betonları & Zemin",
+      "serviceType": "Endüstriyel Saha Betonu",
+      "title": "Lazer Screed Helikopterli Saha Betonları & Zemin | Kuzey Deniz İnşaat",
+      "description": "Fabrika, lojistik antrepo, otopark ve liman sahaları için kuvars/korund yüzey sertleştiricili lazer perdahlı endüstriyel saha betonları.",
+      "keywords": "saha betonu adana, helikopterli şap, lazer screed beton, fabrika zemin betonu, yüzey sertleştirici zemin",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-3.jpg",
+      "image": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-3.jpg",
+      "heroBadge": "Disiplin 05 • 12 İmalat Kalemi",
+      "h1": "Saha Betonları & Zemin",
+      "leadSummary": "Lazer perdahlı helikopterli endüstriyel saha betonları, ağır yük otopark betonları, beton apronlar ve yüzey sertleştiricili zemin kaplamaları.",
+      "changefreq": "monthly",
+      "priority": "0.8",
+      "highlights": [
+        "Lazer Screed Nivo ile Sıfır Kod Sapmalı Döküm",
+        "Kuvars & Korund Agregalı Tozumaz Yüzey Sertleştirici",
+        "Poliüretan Mastik Derz Kesimi ve Kür Membran Kaplama"
+      ],
+      "relatedPaths": ["/projeler/yuregir-dis-hastanesi-tretuar"]
+    },
+    {
+      "id": "srv-ustyapi",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/ustyapi",
+      "navLabel": "Üstyapı & Taşıyıcı Sistemler",
+      "serviceType": "Üstyapı ve Çelik Konstrüksiyon",
+      "title": "Üstyapı, Betonarme & Çelik Taşıyıcı Sistemler | Kuzey Deniz İnşaat",
+      "description": "Endüstriyel çelik konstrüksiyon, monolitik betonarme, prefabrik ve hafif çelik taşıyıcı sistem imalat ve montajı.",
+      "keywords": "çelik konstrüksiyon adana, prefabrik yapı, betonarme üstyapı, hafif çelik sistemler",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 06 • 6 İmalat Kalemi",
+      "h1": "Üstyapı & Taşıyıcı Sistemler",
+      "leadSummary": "Betonarme, endüstriyel çelik konstrüksiyon, prefabrik ve hafif çelik taşıyıcı sistem imalat ve montajı.",
+      "changefreq": "monthly",
+      "priority": "0.8",
+      "highlights": [
+        "Endüstriyel Ağır Çelik Taşıyıcı Konstrüksiyon",
+        "Prefabrik Kolon, Kiriş & Çatı Aşık Montajı",
+        "Monolitik Betonarme Karkas & Kompozit Döşemeler"
+      ]
+    },
+    {
+      "id": "srv-enerji",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/enerji",
+      "navLabel": "Enerji Yapıları & Santraller",
+      "serviceType": "Enerji Tesisleri İnşaatı",
+      "title": "GES, RES, HES & Trafo Merkezi İnşaatları | Kuzey Deniz İnşaat",
+      "description": "Güneş (GES), rüzgar (RES), hidroelektrik santral inşaatları, trafo şalt sahaları ve enerji depolama altyapıları.",
+      "keywords": "ges inşaatı adana, res türbin temeli, trafo binası yapımı, enerji santrali müteahhidi",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 07 • 8 İmalat Kalemi",
+      "h1": "Enerji Yapıları & Santraller",
+      "leadSummary": "GES, RES, HES, trafo merkezleri ve enerji depolama sahaları için hafriyat, zemin düzenleme ve beton altyapı.",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Arazi Tipi GES Zemin Tesviyesi & Çakım Sahaları",
+        "RES Rüzgar Türbini Ağır Betonarme Temel Blokları",
+        "Trafo Merkezleri, Şalt Sahaları & Yüksek Gerilim Altyapısı"
+      ]
+    },
+    {
+      "id": "srv-su",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/su",
+      "navLabel": "Su Yapıları & Arıtma",
+      "serviceType": "Su Yapıları ve Arıtma İnşaatı",
+      "title": "Baraj, Su Deposu, Arıtma & Taşkın Koruma Yapıları | Kuzey Deniz İnşaat",
+      "description": "İleri biyolojik atık su arıtma tesisleri, içme suyu depoları, terfi merkezleri, göletler ve taşkın koruma tahkimatları.",
+      "keywords": "su deposu inşaatı adana, atık su arıtma tesisi, taşkın koruma duvarı, baraj gölet taahhüt",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 08 • 8 İmalat Kalemi",
+      "h1": "Su Yapıları & Arıtma",
+      "leadSummary": "Baraj gövde dolguları, arıtma tesisleri, su depoları, terfi merkezleri ve taşkın koruma tahkimatları.",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Biyolojik & Kimyasal Atık Su Arıtma Havuzları",
+        "Monolitik Su Depoları & Basınçlı Pompa İstasyonları",
+        "Taşkın Koruma Duvarları, Menfezler & Drenaj Kanalları"
+      ]
+    },
+    {
+      "id": "srv-ulasim",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/ulasim",
+      "navLabel": "Ulaşım & Karayolları",
+      "serviceType": "Ulaşım ve Karayolu İnşaatı",
+      "title": "Karayolları, Köprü, Viyadük, Liman & Pist İnşaatı | Kuzey Deniz İnşaat",
+      "description": "Karayolu BSK asfalt, köprü, viyadük, menfez, havalimanı pistleri ve liman rıhtım iskele yapıları.",
+      "keywords": "karayolu asfalt müteahhidi, viyadük köprü inşaatı, liman iskele yapımı, sanat yapıları menfez",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 09 • 10 İmalat Kalemi",
+      "h1": "Ulaşım & Karayolları",
+      "leadSummary": "Karayolu, viyadük, havalimanı pistleri, liman iskeleleri ve metro istasyonları altyapı ve üstyapı imalatı.",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Sıcak Asfalt (BSK) & Stabilize Yol Altyapısı",
+        "Öngermeli Kirişli Viyadük & Köprülü Kavşak Sanat Yapıları",
+        "Havalimanı Pist, Taksi Yolu & Beton Apron İmalatları"
+      ]
+    },
+    {
+      "id": "srv-ticari",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/ticari",
+      "navLabel": "Ticari Yapılar & Showroom",
+      "serviceType": "Ticari Yapı İnşaatı",
+      "title": "AVM, Plaza, Showroom & Akaryakıt İstasyonu İnşaatı | Kuzey Deniz İnşaat",
+      "description": "Modern iş merkezleri, plazalar, araç showroomları, zincir marketler ve akaryakıt istasyonları anahtar teslim yapımı.",
+      "keywords": "plaza iş merkezi inşaatı adana, araç showroom yapımı, akaryakıt istasyonu kanopi inşaatı, ticari yapı müteahhidi",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 10 • 8 İmalat Kalemi",
+      "h1": "Ticari Yapılar & Showroom",
+      "leadSummary": "AVM, plaza, araç showroomları, zincir marketler ve akaryakıt istasyonları için modern ticari mimari.",
+      "changefreq": "monthly",
+      "priority": "0.8",
+      "highlights": [
+        "Geniş Kolonsuz Açıklıklı Çelik & Karkas Showroomlar",
+        "Akaryakıt İstasyonları, Kanopi & Yeraltı Tank Havuzları",
+        "A+ İklimlendirme, Yangın Otomasyonu & Alışveriş Merkezleri"
+      ],
+      "relatedPaths": ["/projeler/kuzey-yildizi", "/projeler/poyraz-marin"]
+    },
+    {
+      "id": "srv-turizm",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/turizm",
+      "navLabel": "Turizm & Konaklama Yapıları",
+      "serviceType": "Turizm Tesisi İnşaatı",
+      "title": "Otel, Tatil Köyü & Termal Tesis İnşaatları | Kuzey Deniz İnşaat",
+      "description": "5 yıldızlı oteller, butik oteller, tatil köyleri, termal tesisler ve marinaya entegre konaklama yapıları.",
+      "keywords": "otel inşaatı adana mersin, tatil köyü müteahhidi, termal tesis inşaatı, bungalov tesisi yapımı",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 11 • 7 İmalat Kalemi",
+      "h1": "Turizm & Konaklama Yapıları",
+      "leadSummary": "5 yıldızlı oteller, tatil köyleri, marinaya entegre tesisler ve doğayla uyumlu konaklama yapıları.",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Akustik Ses İzolasyonlu Otel Odaları & Kongre Salonları",
+        "Termal Havuz, SPA & Isıtmalı Aquapark Yapıları",
+        "Doğayla Barışık Butik Ahşap & Çelik Bungalov Kompleksleri"
+      ]
+    },
+    {
+      "id": "srv-tarim",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/tarim",
+      "navLabel": "Tarım & Hayvancılık Yapıları",
+      "serviceType": "Tarımsal Yapı İnşaatı",
+      "title": "Modern Sera, Silo, Çiftlik & Tarım Deposu İnşaatı | Kuzey Deniz İnşaat",
+      "description": "Çukurova bölgesinde teknolojik sera kurulumları, besi çiftlikleri, hububat siloları ve tarımsal soğuk hava depoları.",
+      "keywords": "sera inşaatı çukurova adana, besi çiftliği ahır inşaatı, hububat silosu beton temel, tarım deposu yapımı",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 12 • 8 İmalat Kalemi",
+      "h1": "Tarım & Hayvancılık Yapıları",
+      "leadSummary": "Modern polikarbon/cam sera kurulumları, yüksek kapasiteli besi çiftlikleri, silolar ve tarımsal depo betonları.",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Modern İklim Kontrollü Teknolojik Sera Temelleri",
+        "Büyükbaş & Küçükbaş Besi Çiftliği Çelik Yapıları",
+        "Tahıl Silosu Konik Taban & Lojistik Yükleme Çukurları"
+      ]
+    },
+    {
+      "id": "srv-cevre",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/cevre",
+      "navLabel": "Çevre & Peyzaj Yapıları",
+      "serviceType": "Çevre Düzenleme ve Peyzaj",
+      "title": "Millet Bahçeleri, Park, Spor Sahası & Peyzaj İnşaatı | Kuzey Deniz İnşaat",
+      "description": "Millet bahçeleri, kentsel rekreasyon alanları, halı saha, tartan pist yürüyüş ve bisiklet yolları, çevre ihata düzenlemeleri.",
+      "keywords": "millet bahçesi yapımı, park peyzaj müteahhidi adana, spor sahası tartan pist, çevre düzenleme taahhüt",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
+      "image": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
+      "heroBadge": "Disiplin 13 • 8 İmalat Kalemi",
+      "h1": "Çevre & Peyzaj Yapıları",
+      "leadSummary": "Millet bahçeleri, rekreasyon alanları, kentsel parklar, tartan pist yürüyüş ve bisiklet yolları.",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Otomatik Zaman Ayarlı Sulama & Drenaj Altyapısı",
+        "EPDM Tartan Koşu Pisti, Bisiklet & Yürüyüş Parkurları",
+        "Biyolojik Gölet, Botanik Bahçesi & Sosyal Donatı Binaları"
+      ],
+      "relatedPaths": ["/projeler/yuregir-dis-hastanesi-tretuar"]
+    },
+    {
+      "id": "srv-kentsel",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/kentsel",
+      "navLabel": "Kentsel Dönüşüm & Güçlendirme",
+      "serviceType": "Kentsel Dönüşüm ve Restorasyon",
+      "title": "Kentsel Dönüşüm, Bina Güçlendirme & Tadilat | Kuzey Deniz İnşaat",
+      "description": "6306 sayılı kanun kapsamında kentsel dönüşüm, karbon elyaf (CFRP) bina güçlendirme, kamu bina tadilatı ve tarihi eser restorasyonu.",
+      "keywords": "kentsel dönüşüm adana, kat karşılığı müteahhit çukurova, bina güçlendirme karbon elyaf, kamu bina tadilat",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg",
+      "image": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg",
+      "heroBadge": "Disiplin 14 • 6 İmalat Kalemi",
+      "h1": "Kentsel Dönüşüm & Restorasyon",
+      "leadSummary": "Riskli bina yıkımı, karbon elyaf ve çelik mantolama ile bina güçlendirme, kapsamlı kamu tadilatı ve tarihi eser restorasyonu.",
+      "changefreq": "monthly",
+      "priority": "0.85",
+      "highlights": [
+        "Riskli Yapı Tespiti & Şeffaf Kat Karşılığı Sözleşme",
+        "Karbon Elyaf (CFRP) & Çelik Mantolama Güçlendirmesi",
+        "Tescilli Kültür Varlıkları ve Kamu Binaları Kapsamlı Tadilatı"
+      ],
+      "relatedPaths": ["/projeler/gecitli-saglik-ocagi-tadilati", "/projeler/kizildere-deprem-konutlari"]
+    },
+    {
+      "id": "srv-ozel",
+      "kind": "service",
+      "parentPath": "/hizmetler",
+      "path": "/hizmetler/ozel",
+      "navLabel": "Özel Yapılar & Data Center",
+      "serviceType": "Özel Güvenlikli Yapı İnşaatı",
+      "title": "Data Center, Ar-Ge, Laboratuvar & Sığınak İnşaatları | Kuzey Deniz İnşaat",
+      "description": "TIER-3/TIER-4 veri merkezleri (Data Center), laboratuvarlar, Ar-Ge merkezleri, sığınaklar ve yüksek güvenlikli özel yapılar.",
+      "keywords": "data center inşaatı, veri merkezi yapımı, ar-ge laboratuvar binası, sığınak korugan inşaatı",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Disiplin 15 • 8 İmalat Kalemi",
+      "h1": "Özel Yapılar & Data Center",
+      "leadSummary": "TIER-3/TIER-4 standartlarında Data Center veri merkezleri, savunma sanayi sığınak ve Ar-Ge tesisleri.",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "TIER-3 & TIER-4 Standardında Veri Merkezi (Data Center) İnşaatı",
+        "Sismik İzolatörlü Temel & EMP Elektromanyetik Kalkan",
+        "Biyometrik Girişli Yüksek Güvenlik & Yangın Gazlı Söndürme"
+      ]
+    },
+    {
       "id": "projeler",
       "path": "/projeler",
       "navLabel": "Projelerimiz",
-      "title": "Projelerimiz | Kuzey Deniz İnşaat",
+      "title": "Projelerimiz & Referanslar | Kuzey Deniz İnşaat",
       "description": "Ceyhan Ulus Sağlık Ocağı, Yüreğir Diş Hastanesi Tretuar, Geçitli Cumhuriyet Sağlık Ocağı, 52 Adet Kızıldere Deprem Konutları ve diğer prestijli projelerimiz.",
       "keywords": "ceyhan ulus sağlık ocağı, yüreğir diş hastanesi tretuar, geçitli sağlık ocağı tadilatı, kızıldere deprem konutları, kuzey panorama konutları, poyraz marin rezidans",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -173,7 +526,7 @@
       "h1": "İmzamızı Taşıyan Prestijli Projeler",
       "leadSummary": "Adana, Ceyhan, Yüreğir ve Çukurova genelinde eksiksiz teslim edilen kamu binaları, sağlık tesisleri, deprem konutları ve devam eden yaşam projelerimizi detaylı inceleyin.",
       "changefreq": "weekly",
-      "priority": "0.9",
+      "priority": "0.95",
       "highlights": [
         "KD-01: Ceyhan Ulus Sağlık Ocağı Yapımı (Eksiksiz Teslim Edildi)",
         "KD-02: Yüreğir Diş Hastanesi Tretuar ve Onarım Yapımı (Eksiksiz Teslim Edildi)",
@@ -231,6 +584,7 @@
     {
       "id": "prj-ceyhan-ulus-saglik-ocagi",
       "kind": "project",
+      "parentPath": "/projeler",
       "projectId": "prj-ceyhan-ulus-saglik-ocagi",
       "path": "/projeler/ceyhan-ulus-saglik-ocagi",
       "navLabel": "Ceyhan Ulus Sağlık Ocağı",
@@ -240,6 +594,10 @@
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
       "ogImageAlt": "Ceyhan Ulus Sağlık Ocağı Yapımı — Kuzey Deniz İnşaat",
       "image": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
+      "images": [
+        { "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg", "title": "Ceyhan Ulus Sağlık Ocağı Dış Görünüm", "caption": "Ceyhan Ulus Sağlık Ocağı tamamlanmış yapı görseli" },
+        { "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-2.jpg", "title": "Ceyhan Ulus Sağlık Ocağı İç Mekan", "caption": "Sağlık ocağı muayene ve ortak kullanım alanları" }
+      ],
       "heroBadge": "Kamu Sağlık Tesisi & Hizmet Binası",
       "h1": "Ceyhan Ulus Sağlık Ocağı Yapımı",
       "leadSummary": "Adana Ceyhan Ulus Mahallesi'nde modern sağlık hizmetlerine erişim sağlayan aile sağlığı merkezi ve sağlık ocağı kompleksi anahtar teslim olarak eksiksiz tamamlanmıştır.",
@@ -247,16 +605,18 @@
       "location": "Ulus Mah., Ceyhan / ADANA",
       "statusLabel": "Eksiksiz Teslim Edildi",
       "changefreq": "monthly",
-      "priority": "0.8",
+      "priority": "0.85",
       "highlights": [
         "C30/C35 Depreme Dayanıklı Betonarme Taşıyıcı Karkas & Radye Temel",
         "Engelli Erişilebilir Rampalar, Asansör & Hissedilebilir Zemin Kaplamaları",
         "Medikal Gaz, VRF İklimlendirme ve Otomatik Jeneratör Altyapısı"
-      ]
+      ],
+      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/bina-konut"]
     },
     {
       "id": "prj-yuregir-dis-hastanesi-tretuar",
       "kind": "project",
+      "parentPath": "/projeler",
       "projectId": "prj-yuregir-dis-hastanesi-tretuar",
       "path": "/projeler/yuregir-dis-hastanesi-tretuar",
       "navLabel": "Yüreğir Diş Hastanesi Tretuar",
@@ -266,6 +626,10 @@
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
       "ogImageAlt": "Yüreğir Diş Hastanesi Tretuar ve Onarım — Kuzey Deniz İnşaat",
       "image": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
+      "images": [
+        { "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg", "title": "Yüreğir Diş Hastanesi Tretuar İmalatı", "caption": "Hastane yerleşkesi kilitli parke ve bordür imalatı" },
+        { "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-2.jpg", "title": "Yüreğir Diş Hastanesi Dış Saha Onarım", "caption": "Yaya yolu, drenaj ve çevre onarım çalışması" }
+      ],
       "heroBadge": "Hastane Altyapı, Tretuar & Onarım",
       "h1": "Yüreğir Diş Hastanesi Tretuar ve Onarım Yapımı",
       "leadSummary": "Yüreğir Ağız ve Diş Sağlığı Hastanesi yerleşkesinde 4.200 m² tretuar, kilitli parke taşı, ambulans yolu, yağmur suyu drenajı ve çevre onarımları anahtar teslim tamamlanmıştır.",
@@ -273,16 +637,18 @@
       "location": "Yüreğir / ADANA",
       "statusLabel": "Eksiksiz Teslim Edildi",
       "changefreq": "monthly",
-      "priority": "0.8",
+      "priority": "0.85",
       "highlights": [
         "Yüksek Dayanımlı Kilitli Parke Taşı ve Bazalt Bordür Kaplamaları",
         "Ambulans Yolu Ağır Yük Zemin Güçlendirmesi & Rogar Izgaraları",
         "Hastane Binası Çevre İzolasyon ve Dış Cephe Onarımları"
-      ]
+      ],
+      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/altyapi"]
     },
     {
       "id": "prj-gecitli-saglik-ocagi-tadilati",
       "kind": "project",
+      "parentPath": "/projeler",
       "projectId": "prj-gecitli-saglik-ocagi-tadilati",
       "path": "/projeler/gecitli-saglik-ocagi-tadilati",
       "navLabel": "Geçitli Sağlık Ocağı Tadilatı",
@@ -292,6 +658,10 @@
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg",
       "ogImageAlt": "Yüreğir Geçitli Sağlık Ocağı Tadilatı — Kuzey Deniz İnşaat",
       "image": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg",
+      "images": [
+        { "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg", "title": "Geçitli Cumhuriyet Sağlık Ocağı Tadilat", "caption": "Yenilenmiş sağlık ocağı dış cephe ve girişi" },
+        { "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-2.jpg", "title": "Geçitli Sağlık Ocağı İç Mekan Modernizasyon", "caption": "Yenilenen muayene odaları ve iç mekanlar" }
+      ],
       "heroBadge": "Kamu Sağlık Tesisi & Bina Tadilatı",
       "h1": "Yüreğir Geçitli Cumhuriyet Sağlık Ocağı Tadilatı",
       "leadSummary": "Adana Yüreğir ilçesi Geçitli Cumhuriyet Mahallesi Aile Sağlığı Merkezi ve Sağlık Ocağı hizmet binasının kapsamlı tadilat, onarım, tesisat ve çevre düzenleme işleri anahtar teslim tamamlanmıştır.",
@@ -299,16 +669,18 @@
       "location": "Geçitli Cumhuriyet Mah., Yüreğir / ADANA",
       "statusLabel": "Eksiksiz Teslim Edildi",
       "changefreq": "monthly",
-      "priority": "0.8",
+      "priority": "0.85",
       "highlights": [
         "Muayene Odaları, Laboratuvar ve Aşı Odası Kapsamlı Revizyonu",
         "İç-Dış Cephe Boya, Mantolama ve Çatı İzolasyon Yenilemesi",
         "Sıhhi Tesisat, Elektrik, Yangın ve İklimlendirme Altyapısı"
-      ]
+      ],
+      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/kentsel"]
     },
     {
       "id": "prj-kizildere-deprem-konutlari",
       "kind": "project",
+      "parentPath": "/projeler",
       "projectId": "prj-kizildere-deprem-konutlari",
       "path": "/projeler/kizildere-deprem-konutlari",
       "navLabel": "52 Adet Deprem Konutu",
@@ -318,6 +690,10 @@
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/kizildere-deprem-konutlari/foto-1.jpg",
       "ogImageAlt": "52 Adet Kızıldere Deprem Konutları — Kuzey Deniz İnşaat",
       "image": "/images/projects/kizildere-deprem-konutlari/foto-1.jpg",
+      "images": [
+        { "loc": "/images/projects/kizildere-deprem-konutlari/foto-1.jpg", "title": "52 Adet Kızıldere Deprem Konutları Dış Cephe", "caption": "Teslim edilen afet ve deprem konutları genel görünüm" },
+        { "loc": "/images/projects/kizildere-deprem-konutlari/foto-5.jpg", "title": "Deprem Konutları İç Mekan Mutfak ve Yaşam Alanı", "caption": "Anahtar teslim tamamlanmış daire iç mekanları" }
+      ],
       "heroBadge": "Afet ve Deprem Konutları",
       "h1": "52 Adet Kızıldere Deprem Konutları İnşaatı",
       "leadSummary": "Deprem bölgesinde hak sahipleri için inşa edilen 52 adet bağımsız konut; mutfak mobilyaları, zemin kaplamaları, banyo donatıları ve çevre ihata duvarlarıyla eksiksiz teslim edilmiştir.",
@@ -325,26 +701,191 @@
       "location": "Kızıldere / ADANA",
       "statusLabel": "Eksiksiz Teslim Edildi",
       "changefreq": "monthly",
-      "priority": "0.85",
+      "priority": "0.9",
       "highlights": [
         "52 Adet Deprem Güvenli Bağımsız Konut Eksiksiz Anahtar Teslim",
         "Radye Jeneral Temel, C35 Yüksek Dayanımlı Betonarme & TBDY 2018 Uyumu",
         "Tamamlanmış Mutfak Mobilyaları, Banyo Donatıları & Çevre Düzenlemesi"
-      ]
+      ],
+      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/bina-konut"]
+    },
+    {
+      "id": "prj-kuzey-panorama",
+      "kind": "project",
+      "parentPath": "/projeler",
+      "projectId": "prj-kuzey-panorama",
+      "path": "/projeler/kuzey-panorama",
+      "navLabel": "Kuzey Panorama Konutları",
+      "title": "Kuzey Panorama Konutları — Çukurova / Adana | Kuzey Deniz İnşaat",
+      "description": "Çukurova Adana'da %75 peyzaj alanı, akıllı ev otomasyonu, C40 betonarme ve 2 araçlık kapalı otoparklı 3+1 ve 4+1 aile yaşam projesi.",
+      "keywords": "kuzey panorama konutları, çukurova yeni konut projesi, adana 3+1 4+1 daireler, akıllı ev konutları",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Konut & Yaşam Projesi",
+      "h1": "Kuzey Panorama Konutları",
+      "leadSummary": "Panoramik şehir manzarası, %75 peyzaj alanı, açık/kapalı yüzme havuzu, çocuk oyun vadisi ve her daireye 2 araçlık kapalı otopark imkanıyla bölgenin en prestijli 3+1 ve 4+1 aile yaşam projesi.",
+      "client": "Kuzey Deniz Yapı Yatırım",
+      "location": "Çukurova / ADANA",
+      "statusLabel": "Devam Ediyor",
+      "changefreq": "weekly",
+      "priority": "0.85",
+      "highlights": [
+        "Akıllı Ev Otomasyonu & Yerden Isıtma Sistemi",
+        "C40 Yüksek Dayanımlı Beton & Radye Jeneral Temel",
+        "Her Daireye 2 Araçlık Kapalı Otopark & 7/24 Özel Güvenlik"
+      ],
+      "relatedPaths": ["/hizmetler/bina-konut"]
+    },
+    {
+      "id": "prj-poyraz-marin",
+      "kind": "project",
+      "parentPath": "/projeler",
+      "projectId": "prj-poyraz-marin",
+      "path": "/projeler/poyraz-marin",
+      "navLabel": "Poyraz Marin Rezidans",
+      "title": "Poyraz Marin Rezidans — Güzelyalı / Adana | Kuzey Deniz İnşaat",
+      "description": "Güzelyalı Bulvar aksında 2+1 loft, 3+1 rezidans ve cadde mağazalarından oluşan yüksek getirili karma yaşam projesi.",
+      "keywords": "poyraz marin rezidans, güzelyalı rezidans projesi, çukurova loft daireler, adana karma proje",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Rezidans & Cadde Mağazaları",
+      "h1": "Poyraz Marin Rezidans",
+      "leadSummary": "Modern cephe mimarisi, geniş teras balkonları ve alt katında seçkin markalara ev sahipliği yapan cadde mağazalarıyla 2+1 loft ve 3+1 rezidans seçenekleri sunan yüksek yatırım getirili karma proje.",
+      "client": "Kuzey Deniz Yapı Yatırım",
+      "location": "Güzelyalı Bulvar Aksı, Çukurova / ADANA",
+      "statusLabel": "Satışları Devam Ediyor",
+      "changefreq": "weekly",
+      "priority": "0.85",
+      "highlights": [
+        "Elektrikli Araç Şarj İstasyonu Altyapısı",
+        "Fitness, Sauna, Lobi ve 7/24 Concierge Hizmeti",
+        "Güneş Enerji Panelleri ile Ortak Alan Verimliliği"
+      ],
+      "relatedPaths": ["/hizmetler/bina-konut", "/hizmetler/ticari"]
+    },
+    {
+      "id": "prj-kuzey-yildizi",
+      "kind": "project",
+      "parentPath": "/projeler",
+      "projectId": "prj-kuzey-yildizi",
+      "path": "/projeler/kuzey-yildizi",
+      "navLabel": "Kuzey Yıldızı Ticaret Merkezi",
+      "title": "Kuzey Yıldızı Ticaret Merkezi — Seyhan / Adana | Kuzey Deniz İnşaat",
+      "description": "Adana Seyhan'da 48 modüler A+ ofis ve 14 kurumsal cadde mağazasından oluşan tam donanımlı iş merkezi ve plaza.",
+      "keywords": "kuzey yıldızı ticaret merkezi, seyhan plaza ofis, adana ticari iş merkezi",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Ticari İş Merkezi & Plaza",
+      "h1": "Kuzey Yıldızı Ticaret Merkezi",
+      "leadSummary": "A+ ofis standartlarında tasarlanan 48 modüler ofis ve 14 kurumsal cadde mağazasından oluşan, yüksek tavanlı, VIP otoparklı ve tam yedekli jeneratör sistemli iş merkezi.",
+      "client": "Kurumsal İş Merkezi Konsorsiyumu",
+      "location": "Merkez İş Aksı, Seyhan / ADANA",
+      "statusLabel": "Tamamlandı",
+      "changefreq": "monthly",
+      "priority": "0.8",
+      "highlights": [
+        "A+ Akıllı Plaza Teknolojisi ve Yüksek Hızlı Asansörler",
+        "%100 Yedeklemeli Jeneratör ve Kesintisiz Güç Altyapısı",
+        "Konferans Salonu ve Kurumsal Lobi Yönetimi"
+      ],
+      "relatedPaths": ["/hizmetler/ticari", "/hizmetler/endustriyel"]
+    },
+    {
+      "id": "prj-mavi-ufuk",
+      "kind": "project",
+      "parentPath": "/projeler",
+      "projectId": "prj-mavi-ufuk",
+      "path": "/projeler/mavi-ufuk",
+      "navLabel": "Mavi Ufuk Müstakil Villaları",
+      "title": "Mavi Ufuk Müstakil Villaları — Adana | Kuzey Deniz İnşaat",
+      "description": "Göl ve doğa manzaralı, müstakil yüzme havuzlu ve kış bahçeli 16 seçkin 5+1 villadan oluşan tamamlanmış villa sitesi.",
+      "keywords": "mavi ufuk villaları, adana müstakil villa, göl manzaralı 5+1 villa",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Müstakil Villa & Özel Konut",
+      "h1": "Mavi Ufuk Müstakil Villaları",
+      "leadSummary": "Doğayla iç içe, her biri müstakil yüzme havuzlu ve özel kış bahçeli 16 seçkin 5+1 villadan oluşan, %100 dolulukla sahiplerine teslim edilmiş lüks villa sitesi.",
+      "client": "Özel Villa Yatırımı",
+      "location": "Göl & Doğa Manzaralı Etap, ADANA",
+      "statusLabel": "Tamamlandı",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Müstakil Yüzme Havuzu ve Özel Bahçe Peyzajı",
+        "Şömine, Galeri Boşluğu ve Akıllı İklimlendirme",
+        "Bohçalama Temel İzolasyonu ve Taşyünü Mantolama"
+      ],
+      "relatedPaths": ["/hizmetler/bina-konut"]
+    },
+    {
+      "id": "prj-kuzey-park",
+      "kind": "project",
+      "parentPath": "/projeler",
+      "projectId": "prj-kuzey-park",
+      "path": "/projeler/kuzey-park",
+      "navLabel": "Kuzey Park Evleri",
+      "title": "Kuzey Park Evleri — Kurttepe / Adana | Kuzey Deniz İnşaat",
+      "description": "Adana Kurttepe'de 120 ailenin güvenle yaşadığı 3+1 daireler, yürüyüş parkurları ve spor kortlarına sahip örnek konut sitesi.",
+      "keywords": "kuzey park evleri, kurttepe konutları adana, adana 3+1 aile sitesi",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Aile Konutları",
+      "h1": "Kuzey Park Evleri",
+      "leadSummary": "Ferah 3+1 daire planları, yürüyüş parkurları, basketbol & tenis kortları ve yüksek yapı kalitesiyle 120 ailenin güvenle yaşadığı örnek konut projemiz.",
+      "client": "Kuzey Deniz İnşaat",
+      "location": "Kurttepe / Kuzey Aksı, ADANA",
+      "statusLabel": "Tamamlandı",
+      "changefreq": "monthly",
+      "priority": "0.75",
+      "highlights": [
+        "Kapalı Otopark & 7/24 Güvenlik Kamera Sistemi",
+        "Basketbol, Tenis Kortu ve Çocuk Oyun Alanları",
+        "Isı ve Akustik Ses Yalıtımlı Duvar Sistemi"
+      ],
+      "relatedPaths": ["/hizmetler/bina-konut"]
+    },
+    {
+      "id": "prj-kuzey-vadi",
+      "kind": "project",
+      "parentPath": "/projeler",
+      "projectId": "prj-kuzey-vadi",
+      "path": "/projeler/kuzey-vadi",
+      "navLabel": "Kuzey Vadi Karma Yaşam",
+      "title": "Kuzey Vadi Karma Yaşam — Adana | Kuzey Deniz İnşaat",
+      "description": "36.000 m² yeşil bina sertifikalı 1+1, 2+1, 3+1 ve 4+1 ekolojik konutlar ve biyolojik göletli karma yaşam projesi.",
+      "keywords": "kuzey vadi karma yaşam, adana ekolojik konut projesi, yeşil bina adana",
+      "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
+      "heroBadge": "Ekolojik Karma Proje",
+      "h1": "Kuzey Vadi Karma Yaşam",
+      "leadSummary": "Sürdürülebilir yeşil bina sertifikası hedefiyle projelendirilen 1+1, 2+1, 3+1 ve 4+1 ekolojik konutlar. Yağmur suyu geri kazanımı, biyolojik gölet ve sosyal kulüp binasıyla ön talep kayıtları başladı.",
+      "client": "Kuzey Deniz Yapı Yatırım",
+      "location": "Yeni Gelişim Koridoru, ADANA",
+      "statusLabel": "Çok Yakında Lansmanda",
+      "changefreq": "monthly",
+      "priority": "0.8",
+      "highlights": [
+        "Ön Talep ve Lansman Öncesi Fiyat Avantajı",
+        "Yağmur Suyu Geri Kazanımı & Biyolojik Gölet",
+        "Sosyal Kulüp Binası ve Geniş Yeşil Koridor"
+      ],
+      "relatedPaths": ["/hizmetler/bina-konut", "/hizmetler/cevre"]
     }
   ],
   "faqs": [
     {
       "q": "Kuzey Deniz İnşaat hangi alanlarda hizmet vermektedir?",
-      "a": "4734 Sayılı Kamu İhale Kanunu kapsamındaki kamu müteahhitliği, sağlık tesisleri ve deprem konutları başta olmak üzere konut ve rezidanslar, endüstriyel fabrikalar, altyapı, saha betonu, enerji santralleri ve kentsel dönüşüm dahil 15 ana mühendislik disiplininde hizmet sunmaktadır."
+      "a": "Kuzeydeniz İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi; 4734 Sayılı Kamu İhale Kanunu kapsamındaki kamu müteahhitliği, sağlık ocakları, hastane onarımları ve afet/deprem konutları başta olmak üzere konut ve rezidanslar, OSB fabrika yapıları, altyapı, lazer screed saha betonları, enerji santralleri ve kentsel dönüşüm dahil 15 ana mühendislik disiplininde hizmet sunmaktadır."
     },
     {
-      "q": "Kuzey Deniz İnşaat hangi bölgelerde faaliyet göstermektedir?",
-      "a": "Adana (Çukurova, Seyhan, Yüreğir, Ceyhan, Sarıçam, Kozan) merkezli olmak üzere Mersin, Tarsus, Osmaniye, Hatay, Gaziantep ve Türkiye genelinde kamu ve özel sektör projeleri yürütmektedir."
+      "q": "Kuzey Deniz İnşaat'ın Adana ve Çukurova'da tamamladığı başlıca kamu projeleri nelerdir?",
+      "a": "Ceyhan Ulus Sağlık Ocağı Yapımı, Yüreğir Ağız ve Diş Sağlığı Hastanesi Tretuar ve Onarım Yapımı, Yüreğir Geçitli Cumhuriyet Sağlık Ocağı Tadilatı ve 52 Adet Kızıldere Deprem Konutları İnşaatı projeleri eksiksiz olarak tamamlanıp teslim edilmiştir."
     },
     {
-      "q": "Kuzey Deniz İnşaat ile nasıl iletişime geçebiliriz?",
-      "a": "+90 533 677 91 09 numaralı telefon ve WhatsApp hattımızdan, info@kuzeydenizinsaat.com.tr e-posta adresimizden veya www.kuzeydenizinsaat.com.tr/iletisim sayfasındaki çevrimiçi formdan doğrudan ulaşabilirsiniz."
+      "q": "Kuzey Deniz İnşaat hangi il ve ilçelerde faaliyet göstermektedir?",
+      "a": "Merkezi Adana Çukurova'da (Güzelyalı Mah.) bulunan firmamız; Adana (Çukurova, Seyhan, Yüreğir, Ceyhan, Sarıçam, Kozan), Mersin, Tarsus, Osmaniye, Hatay, Gaziantep ve Türkiye genelinde kamu ve özel sektör taahhüt projeleri yürütmektedir."
+    },
+    {
+      "q": "Yapılarınızda hangi deprem güvenliği ve mühendislik standartları uygulanıyor?",
+      "a": "Tüm projelerimiz Türkiye Bina Deprem Yönetmeliği (TBDY 2018), C35/C40 yüksek dayanımlı beton sınıfı, B420C nervürlü yapı çeliği, kapsamlı zemin etüdü, fore kazık ve radye jeneral temel sistemleri ile ISO 9001 / ISO 45001 normlarına tam uyumlu olarak inşa edilir."
+    },
+    {
+      "q": "Kuzey Deniz İnşaat ile nasıl iletişime geçebilir ve teklif alabiliriz?",
+      "a": "+90 533 677 91 09 numaralı telefon ve WhatsApp hattımızdan, info@kuzeydenizinsaat.com.tr kurumsal e-posta adresimizden veya www.kuzeydenizinsaat.com.tr/iletisim sayfasındaki çevrimiçi teklif formundan doğrudan ulaşabilirsiniz."
     }
   ]
 }

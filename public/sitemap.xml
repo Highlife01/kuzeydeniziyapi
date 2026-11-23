@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,50 +13,216 @@
   </url>
   <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/kurumsal</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/kamu-muteahhitligi</loc>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/bina-konut</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/endustriyel</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/altyapi</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/saha-beton</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/ustyapi</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/enerji</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/su</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/ulasim</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/ticari</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/turizm</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/tarim</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/cevre</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/kentsel</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/hizmetler/ozel</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/projeler</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/iletisim</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/projeler/ceyhan-ulus-saglik-ocagi</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg</image:loc>
+      <image:title>Ceyhan Ulus Sağlık Ocağı Dış Görünüm</image:title>
+      <image:caption>Ceyhan Ulus Sağlık Ocağı tamamlanmış yapı görseli</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/ceyhan-ulus-saglik-ocagi/foto-2.jpg</image:loc>
+      <image:title>Ceyhan Ulus Sağlık Ocağı İç Mekan</image:title>
+      <image:caption>Sağlık ocağı muayene ve ortak kullanım alanları</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/projeler/yuregir-dis-hastanesi-tretuar</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg</image:loc>
+      <image:title>Yüreğir Diş Hastanesi Tretuar İmalatı</image:title>
+      <image:caption>Hastane yerleşkesi kilitli parke ve bordür imalatı</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-2.jpg</image:loc>
+      <image:title>Yüreğir Diş Hastanesi Dış Saha Onarım</image:title>
+      <image:caption>Yaya yolu, drenaj ve çevre onarım çalışması</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.kuzeydenizinsaat.com.tr/projeler/gecitli-saglik-ocagi-tadilati</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg</image:loc>
+      <image:title>Geçitli Cumhuriyet Sağlık Ocağı Tadilat</image:title>
+      <image:caption>Yenilenmiş sağlık ocağı dış cephe ve girişi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/gecitli-saglik-ocagi-tadilati/foto-2.jpg</image:loc>
+      <image:title>Geçitli Sağlık Ocağı İç Mekan Modernizasyon</image:title>
+      <image:caption>Yenilenen muayene odaları ve iç mekanlar</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/kizildere-deprem-konutlari</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/kizildere-deprem-konutlari/foto-1.jpg</image:loc>
+      <image:title>52 Adet Kızıldere Deprem Konutları Dış Cephe</image:title>
+      <image:caption>Teslim edilen afet ve deprem konutları genel görünüm</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kuzeydenizinsaat.com.tr/images/projects/kizildere-deprem-konutlari/foto-5.jpg</image:loc>
+      <image:title>Deprem Konutları İç Mekan Mutfak ve Yaşam Alanı</image:title>
+      <image:caption>Anahtar teslim tamamlanmış daire iç mekanları</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/kuzey-panorama</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/poyraz-marin</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/kuzey-yildizi</loc>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/kizildere-deprem-konutlari</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/mavi-ufuk</loc>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/kuzey-park</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kuzeydenizinsaat.com.tr/projeler/kuzey-vadi</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

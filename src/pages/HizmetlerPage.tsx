@@ -159,6 +159,14 @@ export const HizmetlerPage: React.FC = () => {
 
                       <div className="pt-2 flex flex-wrap gap-3 items-center">
                         <Link
+                          to={`/hizmetler/${srv.id}`}
+                          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-[#042A53]/20 hover:border-[#F25C05] text-[#042A53] hover:text-[#F25C05] font-bold text-xs uppercase tracking-wider transition shadow-xs"
+                        >
+                          <i className="fa-solid fa-up-right-from-square" />
+                          <span>Detay Sayfası</span>
+                        </Link>
+
+                        <Link
                           to={`/iletisim?hizmet=${encodeURIComponent(srv.title)}`}
                           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#F25C05] hover:brightness-110 text-white font-bold text-xs uppercase tracking-wider transition shadow-md"
                         >

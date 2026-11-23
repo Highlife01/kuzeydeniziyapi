@@ -141,6 +141,13 @@ export const ProjelerPage: React.FC = () => {
                   </span>
                   <div className="flex items-center gap-3">
                     <Link
+                      to={`/projeler/${project.id.replace(/^prj-/, '')}`}
+                      onClick={(e) => e.stopPropagation()}
+                      className="text-[#042A53] hover:text-[#F25C05] inline-flex items-center gap-1 transition"
+                    >
+                      <span>Sayfası</span>
+                    </Link>
+                    <Link
                       to="/iletisim"
                       onClick={(e) => e.stopPropagation()}
                       className="text-[#0068C9] hover:text-[#F25C05] inline-flex items-center gap-1 transition"

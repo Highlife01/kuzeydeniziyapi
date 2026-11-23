@@ -540,14 +540,24 @@ export const HomePage: React.FC = () => {
                     </div>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => setSelectedProject(project)}
-                    className="w-full py-3.5 rounded-2xl bg-slate-100 group-hover:bg-[#042A53] text-[#042A53] group-hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2"
-                  >
-                    <span>Proje Detaylarını İncele</span>
-                    <i className="fa-solid fa-arrow-right text-xs" />
-                  </button>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedProject(project)}
+                      className="flex-1 py-3.5 rounded-2xl bg-slate-100 group-hover:bg-[#042A53] text-[#042A53] group-hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2"
+                    >
+                      <span>Proje Detaylarını İncele</span>
+                      <i className="fa-solid fa-arrow-right text-xs" />
+                    </button>
+                    <Link
+                      to={`/projeler/${project.id.replace(/^prj-/, '')}`}
+                      aria-label={`${project.title} detay sayfası`}
+                      title="Proje Detay Sayfası"
+                      className="px-4 py-3.5 rounded-2xl bg-slate-100 hover:bg-[#F25C05] text-[#042A53] hover:text-white font-bold text-sm transition-all flex items-center justify-center"
+                    >
+                      <i className="fa-solid fa-up-right-from-square text-xs" />
+                    </Link>
+                  </div>
                 </div>
               </article>
             ))}
@@ -578,6 +588,7 @@ export const HomePage: React.FC = () => {
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 {
+                  slug: 'kamu-muteahhitligi',
                   title: 'Kamu Müteahhitliği & Taahhüt',
                   desc: '4734 Sayılı KİK kapsamında kamu binaları, adliye, hastane, okul, afet ve deprem konutları anahtar teslim taahhütleri.',
                   tag: '4734 KİK & EKAP UYUMLU',
@@ -586,6 +597,7 @@ export const HomePage: React.FC = () => {
                   tagColor: 'text-[#F7941D]',
                 },
                 {
+                  slug: 'bina-konut',
                   title: 'Bina & Konut İnşaatları',
                   desc: 'Rezidans, villa, toplu konut ve yaşam projelerinde C35/C40 betonarme ve radye temel ile yüksek deprem güvenliği.',
                   tag: 'YÜKSEK KONFOR & GÜVENLİK',
@@ -594,6 +606,7 @@ export const HomePage: React.FC = () => {
                   tagColor: 'text-sky-400',
                 },
                 {
+                  slug: 'endustriyel',
                   title: 'Endüstriyel Tesisler & Fabrika',
                   desc: 'OSB fabrika yapıları, ağır sanayi tesisleri, soğuk hava depoları ve hangarlar için entegre çelik karkas çözümleri.',
                   tag: 'AĞIR SANAYİ MİMARİSİ',
@@ -602,6 +615,7 @@ export const HomePage: React.FC = () => {
                   tagColor: 'text-[#F7941D]',
                 },
                 {
+                  slug: 'altyapi',
                   title: 'Altyapı & Boru Hatları',
                   desc: 'Otoyol, demiryolu, köprü, tünel, içme suyu, doğalgaz ve petrol boru hatlarında lazer hassasiyetli altyapı mühendisliği.',
                   tag: 'KESİNTİSİZ ALTYAPI',
@@ -610,6 +624,7 @@ export const HomePage: React.FC = () => {
                   tagColor: 'text-sky-400',
                 },
                 {
+                  slug: 'saha-beton',
                   title: 'Saha Betonları & Zemin',
                   desc: 'Lazer screed nivo ile helikopter perdahlı endüstriyel zeminler, ağır yük otopark betonları ve apron imalatları.',
                   tag: 'TOZUMAZ KUVARS ZEMİN',
@@ -618,6 +633,7 @@ export const HomePage: React.FC = () => {
                   tagColor: 'text-[#F7941D]',
                 },
                 {
+                  slug: 'kentsel',
                   title: 'Kentsel Dönüşüm & Güçlendirme',
                   desc: 'Riskli yapıların yenilenmesi, karbon elyaf ve çelik mantolama ile güçlendirme ve şeffaf kat karşılığı arsa modelleri.',
                   tag: 'GÜVENLİ DÖNÜŞÜM',
@@ -628,7 +644,7 @@ export const HomePage: React.FC = () => {
               ].map((srv, idx) => (
                 <Link
                   key={idx}
-                  to="/hizmetler"
+                  to={`/hizmetler/${srv.slug}`}
                   className="group bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/10 hover:border-[#F7941D]/60 rounded-3xl p-7 transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>

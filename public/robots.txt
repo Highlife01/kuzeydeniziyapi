@@ -99,6 +99,47 @@ Disallow: /yonetim
 Disallow: /api
 Disallow: /api/
 
+User-agent: Applebot
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /panel
+Disallow: /admin
+Disallow: /yonetim
+Disallow: /api
+Disallow: /api/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /panel
+Disallow: /admin
+Disallow: /yonetim
+Disallow: /api
+Disallow: /api/
+
+User-agent: Yandex
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /panel
+Disallow: /admin
+Disallow: /yonetim
+Disallow: /api
+Disallow: /api/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /panel
+Disallow: /admin
+Disallow: /yonetim
+Disallow: /api
+Disallow: /api/
+
 Sitemap: https://www.kuzeydenizinsaat.com.tr/sitemap.xml
 # LLMs & GEO Context: https://www.kuzeydenizinsaat.com.tr/llms.txt
 # Extended Reference: https://www.kuzeydenizinsaat.com.tr/llms-full.txt
+# Entity JSON-LD: https://www.kuzeydenizinsaat.com.tr/entity.jsonld

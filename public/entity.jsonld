@@ -7,7 +7,9 @@
   ],
   "@id": "https://www.kuzeydenizinsaat.com.tr/#organization",
   "name": "Kuzeydeniz İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi",
+  "legalName": "Kuzeydeniz İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi",
   "alternateName": "Kuzey Deniz İnşaat",
+  "description": "Güvenle Yükselen Modern Yapılar — Kamu Müteahhitliği, Konut, Rezidans & Taahhüt",
   "url": "https://www.kuzeydenizinsaat.com.tr/",
   "logo": {
     "@type": "ImageObject",
@@ -20,6 +22,18 @@
   "email": "info@kuzeydenizinsaat.com.tr",
   "foundingDate": "2017-01-04",
   "taxID": "6010491372",
+  "priceRange": "₺₺₺",
+  "knowsLanguage": "tr-TR",
+  "knowsAbout": [
+    "Kamu Müteahhitliği (4734 Sayılı KİK)",
+    "Afet ve Deprem Konutları İnşaatı",
+    "Sağlık Ocağı ve Hastane Yapımı & Onarımı",
+    "Konut, Rezidans ve Villa Projeleri",
+    "Endüstriyel Fabrika ve Depo İnşaatı",
+    "Altyapı, Tretuar ve Boru Hatları",
+    "Lazer Screed Endüstriyel Saha Betonu",
+    "Kentsel Dönüşüm ve Bina Güçlendirme"
+  ],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Güzelyalı Mah. 81178 Sk. Yalı 2 Apt No: 6 İç Kapı No: 02",
@@ -30,62 +44,93 @@
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "37.0420",
-    "longitude": "35.2830"
+    "latitude": 37.042,
+    "longitude": 35.283
   },
   "hasMap": "https://maps.google.com/?q=G%C3%BCzelyal%C4%B1+Mah.+81178+Sk.+Yal%C4%B1+2+Apt+No+6+%C3%87ukurova+Adana",
   "areaServed": [
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Adana"
     },
     {
-      "@type": "Place",
-      "name": "Çukurova"
+      "@type": "AdministrativeArea",
+      "name": "Çukurova, Adana"
     },
     {
-      "@type": "Place",
-      "name": "Seyhan"
+      "@type": "AdministrativeArea",
+      "name": "Seyhan, Adana"
     },
     {
-      "@type": "Place",
-      "name": "Yüreğir"
+      "@type": "AdministrativeArea",
+      "name": "Yüreğir, Adana"
     },
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Ceyhan"
     },
     {
-      "@type": "Place",
-      "name": "Sarıçam"
+      "@type": "AdministrativeArea",
+      "name": "Sarıçam, Adana"
     },
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Kozan"
     },
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Mersin"
     },
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Tarsus"
     },
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Osmaniye"
     },
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Hatay"
     },
     {
-      "@type": "Place",
+      "@type": "City",
       "name": "Gaziantep"
     },
     {
-      "@type": "Place",
+      "@type": "Country",
       "name": "Türkiye"
+    },
+    {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.042,
+        "longitude": 35.283
+      },
+      "geoRadius": "250000"
+    }
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+905336779109",
+      "email": "info@kuzeydenizinsaat.com.tr",
+      "contactType": "customer service",
+      "areaServed": "TR",
+      "availableLanguage": [
+        "Turkish"
+      ]
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": "+905336779109",
+      "email": "info@kuzeydenizinsaat.com.tr",
+      "contactType": "sales",
+      "areaServed": "TR",
+      "availableLanguage": [
+        "Turkish"
+      ]
     }
   ],
   "openingHoursSpecification": [
@@ -100,9 +145,135 @@
         "Saturday"
       ],
       "opens": "08:30",
-      "closes": "18:00"
+      "closes": "18:30"
     }
   ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "15 Disiplinde İnşaat, Kamu Müteahhitliği ve Altyapı Hizmetleri",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kamu Müteahhitliği & Taahhüt",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/kamu-muteahhitligi"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bina & Konut İnşaatları",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/bina-konut"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Endüstriyel İnşaatlar & Tesisler",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/endustriyel"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Altyapı & Boru Hatları",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/altyapi"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Saha Betonları & Zemin",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/saha-beton"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Üstyapı & Taşıyıcı Sistemler",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/ustyapi"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Enerji Yapıları & Santraller",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/enerji"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Su Yapıları & Arıtma",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/su"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ulaşım & Karayolları",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/ulasim"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ticari Yapılar & Showroom",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/ticari"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Turizm & Konaklama Yapıları",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/turizm"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Tarım & Hayvancılık Yapıları",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/tarim"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Çevre & Peyzaj Yapıları",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/cevre"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kentsel Dönüşüm & Güçlendirme",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/kentsel"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Özel Yapılar & Data Center",
+          "url": "https://www.kuzeydenizinsaat.com.tr/hizmetler/ozel"
+        }
+      }
+    ]
+  },
   "sameAs": [
     "https://www.kuzeydenizinsaat.com.tr",
     "https://kuzeydenizinsaat.com.tr"
