@@ -1,7 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { SEED_PROJECTS } from '../../data/seedData';
 import { SERVICES_CATALOG } from '../../data/servicesData';
 import {
+  SEO_FAQS,
   SEO_ROUTES,
   SEO_SITE,
   buildAbsoluteUrl,
@@ -10,11 +13,42 @@ import {
 } from '../../seo/seoData';
 
 describe('SEO & GEO Catalog Integrity', () => {
-  it('enforces canonical kuzeydenizinsaat.com.tr identity and contact info', () => {
+  it('enforces canonical kuzeydenizinsaat.com.tr identity, contact info, and clean sameAs', () => {
     expect(SEO_SITE.url).toBe('https://www.kuzeydenizinsaat.com.tr');
     expect(SEO_SITE.domain).toBe('www.kuzeydenizinsaat.com.tr');
     expect(SEO_SITE.email).toBe('info@kuzeydenizinsaat.com.tr');
     expect(SEO_SITE.ogImage).toContain('https://www.kuzeydenizinsaat.com.tr/');
+    expect(SEO_SITE.sameAs).not.toContain('https://www.kuzeydenizinsaat.com.tr');
+    expect(SEO_SITE.sameAs).not.toContain('https://kuzeydenizinsaat.com.tr');
+  });
+
+  it('keeps all route titles (30-65) and descriptions (80-165) SERP-safe and images present', () => {
+    for (const route of SEO_ROUTES) {
+      expect(
+        route.title.length,
+        `Title length out of range on ${route.path}: ${route.title.length}`
+      ).toBeGreaterThanOrEqual(30);
+      expect(
+        route.title.length,
+        `Title length out of range on ${route.path}: ${route.title.length}`
+      ).toBeLessThanOrEqual(65);
+      expect(
+        route.description.length,
+        `Description length out of range on ${route.path}: ${route.description.length}`
+      ).toBeGreaterThanOrEqual(80);
+      expect(
+        route.description.length,
+        `Description length out of range on ${route.path}: ${route.description.length}`
+      ).toBeLessThanOrEqual(165);
+
+      const routeImages = (route as { images?: { loc: string }[] }).images || [];
+      for (const img of routeImages) {
+        if (img.loc.startsWith('/')) {
+          const fullDiskPath = path.resolve(process.cwd(), 'public', img.loc.slice(1));
+          expect(fs.existsSync(fullDiskPath), `Missing sitemap image ${img.loc}`).toBe(true);
+        }
+      }
+    }
   });
 
   it('covers all 15 SERVICES_CATALOG disciplines as SEO routes', () => {
@@ -91,6 +125,39 @@ describe('SEO & GEO Catalog Integrity', () => {
 
     const projectRoute = getSeoRouteByPath('/projeler/ceyhan-ulus-saglik-ocagi');
     const projectLd = buildRouteJsonLd(projectRoute!) as { '@graph': Record<string, unknown>[] };
-    expect(projectLd['@graph'].some((n) => n['@type'] === 'CreativeWork')).toBe(true);
+    const creativeWork = projectLd['@graph'].find((n) => n['@type'] === 'CreativeWork') as {
+      locationCreated?: { address?: { addressLocality?: string } };
+    };
+    expect(creativeWork).toBeDefined();
+    expect(creativeWork.locationCreated?.address?.addressLocality).toBe('Ceyhan');
+
+    const kurumsalLd = buildRouteJsonLd(getSeoRouteByPath('/kurumsal')!) as {
+      '@graph': Record<string, unknown>[];
+    };
+    expect(
+      kurumsalLd['@graph'].some(
+        (n) => Array.isArray(n['@type']) && n['@type'].includes('AboutPage')
+      )
+    ).toBe(true);
+
+    const hizmetlerLd = buildRouteJsonLd(getSeoRouteByPath('/hizmetler')!) as {
+      '@graph': Record<string, unknown>[];
+    };
+    expect(
+      hizmetlerLd['@graph'].some(
+        (n) => Array.isArray(n['@type']) && n['@type'].includes('CollectionPage')
+      )
+    ).toBe(true);
+
+    const iletisimLd = buildRouteJsonLd(getSeoRouteByPath('/iletisim')!) as {
+      '@graph': Record<string, unknown>[];
+    };
+    expect(
+      iletisimLd['@graph'].some(
+        (n) => Array.isArray(n['@type']) && n['@type'].includes('ContactPage')
+      )
+    ).toBe(true);
+
+    expect(SEO_FAQS.length).toBeGreaterThanOrEqual(5);
   });
 });

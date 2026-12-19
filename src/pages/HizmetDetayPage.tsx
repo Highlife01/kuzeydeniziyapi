@@ -78,6 +78,7 @@ export const HizmetDetayPage: React.FC = () => {
                 <img
                   src={route.image}
                   alt={route.ogImageAlt || route.h1}
+                  decoding="async"
                   className="w-full h-[380px] object-cover"
                 />
               </div>

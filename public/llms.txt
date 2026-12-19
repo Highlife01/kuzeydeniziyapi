@@ -2,6 +2,8 @@
 
 > Güvenle Yükselen Modern Yapılar — Kamu Müteahhitliği, Konut, Rezidans & Taahhüt. 15 ana mühendislik ve kamu müteahhitliği disiplininde (Adana, Çukurova, Seyhan, Yüreğir, Ceyhan, Sarıçam, Kozan, Mersin, Tarsus, Osmaniye, Hatay, Gaziantep, Türkiye) hizmet veren kurumsal inşaat ve taahhüt firması.
 
+Son Güncelleme: 2026-12-19
+
 ## Temel Kurumsal Bilgiler
 - **Resmi Ticaret Unvanı:** Kuzeydeniz İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi
 - **Kanonik Web Sitesi:** https://www.kuzeydenizinsaat.com.tr/
@@ -13,15 +15,21 @@
 - **Tek Telefon & WhatsApp:** +90 533 677 91 09 (https://wa.me/905336779109)
 - **E-Posta:** info@kuzeydenizinsaat.com.tr
 
+## Mühendislik ve İhale Standartları
+- 4734 Sayılı Kamu İhale Kanunu (KİK) ve EKAP uyumlu anahtar teslim taahhüt
+- TBDY 2018 Türkiye Bina Deprem Yönetmeliği, radye temel ve C35/C40 betonarme
+- 6306 Sayılı Kanun kapsamında kentsel dönüşüm ve karbon elyaf (CFRP) bina güçlendirme
+- Lazer screed helikopter perdahlı endüstriyel saha betonu ve altyapı mühendisliği
+
 ## Ana Sayfalar
-- [Ana Sayfa](https://www.kuzeydenizinsaat.com.tr/): Kuzey Deniz İnşaat; Adana, Çukurova, Yüreğir ve Ceyhan genelinde kamu müteahhitliği, deprem konutları, sağlık tesisi yapımı, modern konut projeleri ve ticari plazalar. Tel & WhatsApp: +90 533 677 91 09
+- [Ana Sayfa](https://www.kuzeydenizinsaat.com.tr/): Adana, Çukurova, Yüreğir ve Ceyhan genelinde kamu müteahhitliği, deprem konutları, sağlık tesisi, konut ve ticari plaza projeleri. Tel: +90 533 677 91 09
 - [Kurumsal](https://www.kuzeydenizinsaat.com.tr/kurumsal): Kuzey Deniz İnşaat kurumsal profili, vizyonu, misyonu, kamu müteahhitliği, depreme dayanıklı mühendislik ve kalite standartları.
 - [Faaliyet Alanları](https://www.kuzeydenizinsaat.com.tr/hizmetler): 4734 Sayılı KİK kamu müteahhitliği, bina ve konut, endüstriyel fabrika, altyapı, enerji santralleri, saha betonu ve kentsel dönüşüm dahil 15 ana mühendislik hizmeti.
 - [Projelerimiz](https://www.kuzeydenizinsaat.com.tr/projeler): Ceyhan Ulus Sağlık Ocağı, Yüreğir Diş Hastanesi Tretuar, Geçitli Cumhuriyet Sağlık Ocağı, 52 Adet Kızıldere Deprem Konutları ve diğer prestijli projelerimiz.
 - [İletişim](https://www.kuzeydenizinsaat.com.tr/iletisim): Kuzey Deniz İnşaat iletişim ve teklif formu. Web: www.kuzeydenizinsaat.com.tr • E-Posta: info@kuzeydenizinsaat.com.tr • WhatsApp: +90 533 677 91 09
 
 ## 15 Mühendislik ve Müteahhitlik Disiplini
-- [Kamu Müteahhitliği & Taahhüt](https://www.kuzeydenizinsaat.com.tr/hizmetler/kamu-muteahhitligi): 4734 Sayılı Kamu İhale Kanunu ve EKAP kapsamında kamu binaları, devlet hastaneleri, sağlık ocakları, okullar ve afet/deprem konutları anahtar teslim taahhüt hizmetleri.
+- [Kamu Müteahhitliği & Taahhüt](https://www.kuzeydenizinsaat.com.tr/hizmetler/kamu-muteahhitligi): 4734 KİK ve EKAP kapsamında kamu binaları, devlet hastaneleri, sağlık ocakları, okullar ve afet/deprem konutları anahtar teslim taahhüt hizmetleri.
 - [Bina & Konut İnşaatları](https://www.kuzeydenizinsaat.com.tr/hizmetler/bina-konut): Adana ve Çukurova'da TBDY 2018 uyumlu radye temelli konut, rezidans, toplu konut, villa ve kamu binası inşaatları.
 - [Endüstriyel İnşaatlar & Tesisler](https://www.kuzeydenizinsaat.com.tr/hizmetler/endustriyel): Adana Hacı Sabancı OSB, Ceyhan OSB ve Mersin OSB'de anahtar teslim fabrika, antrepo, soğuk hava deposu ve ağır sanayi tesisi inşaatları.
 - [Altyapı & Boru Hatları](https://www.kuzeydenizinsaat.com.tr/hizmetler/altyapi): İçme suyu, kanalizasyon, yağmur suyu drenaj hatları, tretuar, yol altyapısı ve doğalgaz/petrol boru hattı taahhütleri.
@@ -38,9 +46,9 @@
 - [Özel Yapılar & Data Center](https://www.kuzeydenizinsaat.com.tr/hizmetler/ozel): TIER-3/TIER-4 veri merkezleri (Data Center), laboratuvarlar, Ar-Ge merkezleri, sığınaklar ve yüksek güvenlikli özel yapılar.
 
 ## Tamamlanan & Devam Eden Referans Projeler
-- [Ceyhan Ulus Sağlık Ocağı (Ulus Mah., Ceyhan / ADANA · Eksiksiz Teslim Edildi)](https://www.kuzeydenizinsaat.com.tr/projeler/ceyhan-ulus-saglik-ocagi): Adana Ceyhan Ulus Mahallesi anahtar teslim sağlık ocağı ve aile sağlığı merkezi yapım işi. C30/C35 betonarme karkas, medikal altyapı ve çevre düzenlemesiyle eksiksiz teslim edildi.
+- [Ceyhan Ulus Sağlık Ocağı (Ulus Mah., Ceyhan / ADANA · Eksiksiz Teslim Edildi)](https://www.kuzeydenizinsaat.com.tr/projeler/ceyhan-ulus-saglik-ocagi): Adana Ceyhan Ulus Mahallesi anahtar teslim sağlık ocağı ve aile sağlığı merkezi yapımı; C30/C35 betonarme, medikal altyapı ve çevre düzenlemesi.
 - [Yüreğir Diş Hastanesi Tretuar (Yüreğir / ADANA · Eksiksiz Teslim Edildi)](https://www.kuzeydenizinsaat.com.tr/projeler/yuregir-dis-hastanesi-tretuar): Yüreğir Ağız ve Diş Sağlığı Hastanesi tretuar kaplamaları, ambulans yolu güçlendirmesi, drenaj hatları ve bina onarım işleri eksiksiz teslim edilmiştir.
-- [Geçitli Sağlık Ocağı Tadilatı (Geçitli Cumhuriyet Mah., Yüreğir / ADANA · Eksiksiz Teslim Edildi)](https://www.kuzeydenizinsaat.com.tr/projeler/gecitli-saglik-ocagi-tadilati): Adana Yüreğir Geçitli Cumhuriyet Mahallesi Aile Sağlığı Merkezi ve Sağlık Ocağı hizmet binasının iç/dış cephe, tesisat ve muayene odası modernizasyon işleri eksiksiz teslim edilmiştir.
+- [Geçitli Sağlık Ocağı Tadilatı (Geçitli Cumhuriyet Mah., Yüreğir / ADANA · Eksiksiz Teslim Edildi)](https://www.kuzeydenizinsaat.com.tr/projeler/gecitli-saglik-ocagi-tadilati): Yüreğir Geçitli Cumhuriyet Mahallesi Sağlık Ocağı ve ASM binasının iç/dış cephe, tesisat ve muayene odası modernizasyon işleri eksiksiz teslim edildi.
 - [52 Adet Deprem Konutu (Kızıldere / ADANA · Eksiksiz Teslim Edildi)](https://www.kuzeydenizinsaat.com.tr/projeler/kizildere-deprem-konutlari): Adana Kızıldere mevkiinde afetzedeler için projelendirilen 52 adet deprem konutunun radye temel, C35 betonarme ve anahtar teslim ince işçilikle eksiksiz teslimi.
 - [Kuzey Panorama Konutları (Çukurova / ADANA · Devam Ediyor)](https://www.kuzeydenizinsaat.com.tr/projeler/kuzey-panorama): Çukurova Adana'da %75 peyzaj alanı, akıllı ev otomasyonu, C40 betonarme ve 2 araçlık kapalı otoparklı 3+1 ve 4+1 aile yaşam projesi.
 - [Poyraz Marin Rezidans (Güzelyalı Bulvar Aksı, Çukurova / ADANA · Satışları Devam Ediyor)](https://www.kuzeydenizinsaat.com.tr/projeler/poyraz-marin): Güzelyalı Bulvar aksında 2+1 loft, 3+1 rezidans ve cadde mağazalarından oluşan yüksek getirili karma yaşam projesi.
@@ -48,6 +56,13 @@
 - [Mavi Ufuk Müstakil Villaları (Göl & Doğa Manzaralı Etap, ADANA · Tamamlandı)](https://www.kuzeydenizinsaat.com.tr/projeler/mavi-ufuk): Göl ve doğa manzaralı, müstakil yüzme havuzlu ve kış bahçeli 16 seçkin 5+1 villadan oluşan tamamlanmış villa sitesi.
 - [Kuzey Park Evleri (Kurttepe / Kuzey Aksı, ADANA · Tamamlandı)](https://www.kuzeydenizinsaat.com.tr/projeler/kuzey-park): Adana Kurttepe'de 120 ailenin güvenle yaşadığı 3+1 daireler, yürüyüş parkurları ve spor kortlarına sahip örnek konut sitesi.
 - [Kuzey Vadi Karma Yaşam (Yeni Gelişim Koridoru, ADANA · Çok Yakında Lansmanda)](https://www.kuzeydenizinsaat.com.tr/projeler/kuzey-vadi): 36.000 m² yeşil bina sertifikalı 1+1, 2+1, 3+1 ve 4+1 ekolojik konutlar ve biyolojik göletli karma yaşam projesi.
+
+## Sıkça Sorulan Sorular
+- **Kuzey Deniz İnşaat hangi alanlarda hizmet vermektedir?** Kuzeydeniz İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi; 4734 Sayılı Kamu İhale Kanunu kapsamındaki kamu müteahhitliği, sağlık ocakları, hastane onarımları ve afet/deprem konutları başta olmak üzere konut ve rezidanslar, OSB fabrika yapıları, altyapı, lazer screed saha betonları, enerji santralleri ve kentsel dönüşüm dahil 15 ana mühendislik disiplininde hizmet sunmaktadır.
+- **Kuzey Deniz İnşaat'ın Adana ve Çukurova'da tamamladığı başlıca kamu projeleri nelerdir?** Ceyhan Ulus Sağlık Ocağı Yapımı, Yüreğir Ağız ve Diş Sağlığı Hastanesi Tretuar ve Onarım Yapımı, Yüreğir Geçitli Cumhuriyet Sağlık Ocağı Tadilatı ve 52 Adet Kızıldere Deprem Konutları İnşaatı projeleri eksiksiz olarak tamamlanıp teslim edilmiştir.
+- **Kuzey Deniz İnşaat hangi il ve ilçelerde faaliyet göstermektedir?** Merkezi Adana Çukurova'da (Güzelyalı Mah.) bulunan firmamız; Adana (Çukurova, Seyhan, Yüreğir, Ceyhan, Sarıçam, Kozan), Mersin, Tarsus, Osmaniye, Hatay, Gaziantep ve Türkiye genelinde kamu ve özel sektör taahhüt projeleri yürütmektedir.
+- **Yapılarınızda hangi deprem güvenliği ve mühendislik standartları uygulanıyor?** Tüm projelerimiz Türkiye Bina Deprem Yönetmeliği (TBDY 2018), C35/C40 yüksek dayanımlı beton sınıfı, B420C nervürlü yapı çeliği, kapsamlı zemin etüdü, fore kazık ve radye jeneral temel sistemleri ile ISO 9001 / ISO 45001 normlarına tam uyumlu olarak inşa edilir.
+- **Kuzey Deniz İnşaat ile nasıl iletişime geçebilir ve teklif alabiliriz?** +90 533 677 91 09 numaralı telefon ve WhatsApp hattımızdan, info@kuzeydenizinsaat.com.tr kurumsal e-posta adresimizden veya www.kuzeydenizinsaat.com.tr/iletisim sayfasındaki çevrimiçi teklif formundan doğrudan ulaşabilirsiniz.
 
 ## Kaynak Dosyalar
 - [XML Site Haritası](https://www.kuzeydenizinsaat.com.tr/sitemap.xml)

@@ -57,6 +57,7 @@ export function buildOrganizationNode(catalog) {
     legalName: site.legalName,
     alternateName: site.name,
     description: site.tagline,
+    ...(site.slogan ? { slogan: site.slogan } : {}),
     url: `${site.url}/`,
     logo: {
       '@type': 'ImageObject',
@@ -69,6 +70,12 @@ export function buildOrganizationNode(catalog) {
     email: site.email,
     foundingDate: site.foundingDate,
     taxID: site.taxNumber,
+    identifier: {
+      '@type': 'PropertyValue',
+      name: site.taxOffice || 'Vergi Kimlik Numarası',
+      value: site.taxNumber,
+    },
+    currenciesAccepted: 'TRY',
     priceRange: '₺₺₺',
     knowsLanguage: 'tr-TR',
     knowsAbout: [
@@ -153,13 +160,25 @@ export function buildRouteJsonLd(catalog, route) {
 
   const isLogoImage = routeImage === site.logo || routeImage === site.ogImage;
 
+  const pageTypeById = {
+    kurumsal: ['WebPage', 'AboutPage'],
+    hizmetler: ['WebPage', 'CollectionPage'],
+    projeler: ['WebPage', 'CollectionPage'],
+    iletisim: ['WebPage', 'ContactPage'],
+  };
+  const webPageType =
+    route.kind === 'project'
+      ? ['WebPage', 'ItemPage']
+      : pageTypeById[route.id] || 'WebPage';
+
   const webPageNode = {
-    '@type': route.kind === 'project' ? ['WebPage', 'ItemPage'] : 'WebPage',
+    '@type': webPageType,
     '@id': `${canonicalUrl}#webpage`,
     url: canonicalUrl,
     name: route.title,
     description: route.description,
     inLanguage: 'tr-TR',
+    ...(route.lastmod ? { dateModified: route.lastmod } : {}),
     isPartOf: { '@id': `${site.url}/#website` },
     about: orgRef,
     primaryImageOfPage: {
@@ -210,27 +229,42 @@ export function buildRouteJsonLd(catalog, route) {
       '@id': `${canonicalUrl}#service`,
       name: route.h1,
       serviceType: route.serviceType || route.navLabel,
+      category: 'İnşaat, Mühendislik ve Taahhüt',
       description: route.description,
       url: canonicalUrl,
       image: route.image ? buildAbsoluteUrl(site.url, route.image) : routeImage,
       provider: orgRef,
+      audience: {
+        '@type': 'BusinessAudience',
+        audienceType: 'Kamu kurumları, sanayi kuruluşları, yatırımcılar ve bireysel mülk sahipleri',
+      },
       areaServed: buildAreaServedNodes(site),
     });
   }
 
   if (route.kind === 'project') {
+    const loc = String(route.location || '');
+    const districtMatch = loc.match(/(Çukurova|Seyhan|Yüreğir|Ceyhan|Sarıçam|Kozan|Kızıldere|Kurttepe|Güzelyalı)/i);
+    const addressLocality = districtMatch ? districtMatch[1] : 'Adana';
     graph.push({
       '@type': 'CreativeWork',
       '@id': `${canonicalUrl}#project`,
       name: route.h1,
       description: route.leadSummary,
+      inLanguage: 'tr-TR',
+      ...(route.keywords ? { keywords: route.keywords } : {}),
       url: canonicalUrl,
       image: route.image ? buildAbsoluteUrl(site.url, route.image) : routeImage,
       creator: orgRef,
       locationCreated: {
         '@type': 'Place',
         name: route.location,
-        address: { '@type': 'PostalAddress', addressRegion: 'Adana', addressCountry: 'TR' },
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality,
+          addressRegion: 'Adana',
+          addressCountry: 'TR',
+        },
       },
       ...(route.client ? { sourceOrganization: { '@type': 'Organization', name: route.client } } : {}),
       creativeWorkStatus: route.statusLabel,

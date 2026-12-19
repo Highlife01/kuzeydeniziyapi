@@ -20,10 +20,7 @@
     "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
     "ogImageAlt": "Kuzey Deniz İnşaat — Güvenle Yükselen Modern Yapılar",
     "hasMap": "https://maps.google.com/?q=G%C3%BCzelyal%C4%B1+Mah.+81178+Sk.+Yal%C4%B1+2+Apt+No+6+%C3%87ukurova+Adana",
-    "sameAs": [
-      "https://www.kuzeydenizinsaat.com.tr",
-      "https://kuzeydenizinsaat.com.tr"
-    ],
+    "sameAs": [],
     "geo": {
       "region": "TR-01",
       "placename": "Çukurova, Adana, Türkiye",
@@ -44,7 +41,8 @@
         "Gaziantep",
         "Türkiye"
       ]
-    }
+    },
+    "slogan": "Güvenle Yükselen Modern Yapılar"
   },
   "routes": [
     {
@@ -52,7 +50,7 @@
       "path": "/",
       "navLabel": "Ana Sayfa",
       "title": "Kuzey Deniz İnşaat | Adana Kamu Müteahhitliği, Konut & Taahhüt",
-      "description": "Kuzey Deniz İnşaat; Adana, Çukurova, Yüreğir ve Ceyhan genelinde kamu müteahhitliği, deprem konutları, sağlık tesisi yapımı, modern konut projeleri ve ticari plazalar. Tel & WhatsApp: +90 533 677 91 09",
+      "description": "Adana, Çukurova, Yüreğir ve Ceyhan genelinde kamu müteahhitliği, deprem konutları, sağlık tesisi, konut ve ticari plaza projeleri. Tel: +90 533 677 91 09",
       "keywords": "kuzey deniz inşaat, kuzeydenizinsaat, kamu müteahhitliği adana, deprem konutları, sağlık ocağı yapımı, adana inşaat firmaları, modern konut projeleri, ticari plaza, kentsel dönüşüm",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
       "ogImageAlt": "Kuzey Deniz İnşaat — Güvenle Yükselen Modern Yapılar",
@@ -62,7 +60,11 @@
       "changefreq": "weekly",
       "priority": "1.0",
       "images": [
-        { "loc": "/images/logo.png", "title": "Kuzey Deniz İnşaat Logo", "caption": "Kuzey Deniz İnşaat kurumsal logosu" }
+        {
+          "loc": "/images/logo.png",
+          "title": "Kuzey Deniz İnşaat Logo",
+          "caption": "Kuzey Deniz İnşaat kurumsal logosu"
+        }
       ],
       "highlights": [
         "Ceyhan Ulus Sağlık Ocağı, Yüreğir Diş Hastanesi Tretuar, Geçitli Sağlık Ocağı ve 52 Kızıldere Deprem Konutu eksiksiz teslim",
@@ -121,7 +123,7 @@
       "id": "hizmetler",
       "path": "/hizmetler",
       "navLabel": "Faaliyet Alanları",
-      "title": "15 Mühendislik Disiplini & Kamu Müteahhitliği | Kuzey Deniz İnşaat",
+      "title": "15 Mühendislik Disiplini | Kuzey Deniz İnşaat",
       "description": "4734 Sayılı KİK kamu müteahhitliği, bina ve konut, endüstriyel fabrika, altyapı, enerji santralleri, saha betonu ve kentsel dönüşüm dahil 15 ana mühendislik hizmeti.",
       "keywords": "kamu müteahhitliği, 4734 kamu ihale taahhüt, adliye hastane okul inşaatı, deprem konutları müteahhit, konut rezidans, fabrika inşaatı, altyapı boru hatları, saha betonu, kentsel dönüşüm",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -167,8 +169,8 @@
       "path": "/hizmetler/kamu-muteahhitligi",
       "navLabel": "Kamu Müteahhitliği & Taahhüt",
       "serviceType": "Kamu Müteahhitliği",
-      "title": "Kamu Müteahhitliği & Resmi Taahhüt (4734 KİK) | Kuzey Deniz İnşaat",
-      "description": "4734 Sayılı Kamu İhale Kanunu ve EKAP kapsamında kamu binaları, devlet hastaneleri, sağlık ocakları, okullar ve afet/deprem konutları anahtar teslim taahhüt hizmetleri.",
+      "title": "Kamu Müteahhitliği (4734 KİK) | Kuzey Deniz İnşaat",
+      "description": "4734 KİK ve EKAP kapsamında kamu binaları, devlet hastaneleri, sağlık ocakları, okullar ve afet/deprem konutları anahtar teslim taahhüt hizmetleri.",
       "keywords": "kamu müteahhitliği adana, 4734 kamu ihale müteahhidi, ekap taahhüt, sağlık ocağı yapımı, afet deprem konutu müteahhidi, kamu binası inşaatı",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
       "image": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
@@ -196,7 +198,7 @@
       "path": "/hizmetler/bina-konut",
       "navLabel": "Bina & Konut İnşaatları",
       "serviceType": "Konut ve Bina İnşaatı",
-      "title": "Bina & Konut İnşaatları — Rezidans, Villa, Apartman | Kuzey Deniz İnşaat",
+      "title": "Bina & Konut İnşaatları | Kuzey Deniz İnşaat",
       "description": "Adana ve Çukurova'da TBDY 2018 uyumlu radye temelli konut, rezidans, toplu konut, villa ve kamu binası inşaatları.",
       "keywords": "konut inşaatı adana, rezidans yapımı, villa inşaatı çukurova, toplu konut müteahhit, c40 betonarme",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/kizildere-deprem-konutlari/foto-1.jpg",
@@ -224,7 +226,7 @@
       "path": "/hizmetler/endustriyel",
       "navLabel": "Endüstriyel İnşaatlar & Tesisler",
       "serviceType": "Endüstriyel Tesis İnşaatı",
-      "title": "Endüstriyel Fabrika, Depo & OSB Tesis İnşaatları | Kuzey Deniz İnşaat",
+      "title": "Endüstriyel Fabrika & OSB Yapıları | Kuzey Deniz",
       "description": "Adana Hacı Sabancı OSB, Ceyhan OSB ve Mersin OSB'de anahtar teslim fabrika, antrepo, soğuk hava deposu ve ağır sanayi tesisi inşaatları.",
       "keywords": "adana osb fabrika inşaatı, ceyhan osb müteahhit, antrepo depo yapımı, soğuk hava deposu inşaatı, ağır sanayi tesisi",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -238,7 +240,9 @@
         "OSB İmar, Yangın Yönetmeliği & ÇED Şartname Uyumu",
         "Vibrasyonsuz Ağır Makine Kaide & Yüksek Mukavemetli Temel Betonları"
       ],
-      "relatedPaths": ["/projeler/kuzey-yildizi"]
+      "relatedPaths": [
+        "/projeler/kuzey-yildizi"
+      ]
     },
     {
       "id": "srv-altyapi",
@@ -247,7 +251,7 @@
       "path": "/hizmetler/altyapi",
       "navLabel": "Altyapı & Boru Hatları",
       "serviceType": "Altyapı Mühendisliği",
-      "title": "Altyapı, Drenaj, Tretuar & Boru Hatları İnşaatı | Kuzey Deniz İnşaat",
+      "title": "Altyapı, Drenaj & Boru Hatları | Kuzey Deniz",
       "description": "İçme suyu, kanalizasyon, yağmur suyu drenaj hatları, tretuar, yol altyapısı ve doğalgaz/petrol boru hattı taahhütleri.",
       "keywords": "altyapı müteahhidi adana, yağmur suyu drenaj hattı, içme suyu isale hattı, tretuar bordür yapımı",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
@@ -262,7 +266,9 @@
         "İçme Suyu, Kanalizasyon & Yağmur Suyu Drenaj Şebekeleri",
         "HDPE, Çelik & Koruge Boru Hatları Altyapı Mühendisliği"
       ],
-      "relatedPaths": ["/projeler/yuregir-dis-hastanesi-tretuar"]
+      "relatedPaths": [
+        "/projeler/yuregir-dis-hastanesi-tretuar"
+      ]
     },
     {
       "id": "srv-saha-beton",
@@ -271,7 +277,7 @@
       "path": "/hizmetler/saha-beton",
       "navLabel": "Saha Betonları & Zemin",
       "serviceType": "Endüstriyel Saha Betonu",
-      "title": "Lazer Screed Helikopterli Saha Betonları & Zemin | Kuzey Deniz İnşaat",
+      "title": "Endüstriyel Saha Betonları | Kuzey Deniz İnşaat",
       "description": "Fabrika, lojistik antrepo, otopark ve liman sahaları için kuvars/korund yüzey sertleştiricili lazer perdahlı endüstriyel saha betonları.",
       "keywords": "saha betonu adana, helikopterli şap, lazer screed beton, fabrika zemin betonu, yüzey sertleştirici zemin",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-3.jpg",
@@ -286,7 +292,9 @@
         "Kuvars & Korund Agregalı Tozumaz Yüzey Sertleştirici",
         "Poliüretan Mastik Derz Kesimi ve Kür Membran Kaplama"
       ],
-      "relatedPaths": ["/projeler/yuregir-dis-hastanesi-tretuar"]
+      "relatedPaths": [
+        "/projeler/yuregir-dis-hastanesi-tretuar"
+      ]
     },
     {
       "id": "srv-ustyapi",
@@ -295,7 +303,7 @@
       "path": "/hizmetler/ustyapi",
       "navLabel": "Üstyapı & Taşıyıcı Sistemler",
       "serviceType": "Üstyapı ve Çelik Konstrüksiyon",
-      "title": "Üstyapı, Betonarme & Çelik Taşıyıcı Sistemler | Kuzey Deniz İnşaat",
+      "title": "Üstyapı & Çelik Sistemler | Kuzey Deniz İnşaat",
       "description": "Endüstriyel çelik konstrüksiyon, monolitik betonarme, prefabrik ve hafif çelik taşıyıcı sistem imalat ve montajı.",
       "keywords": "çelik konstrüksiyon adana, prefabrik yapı, betonarme üstyapı, hafif çelik sistemler",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -339,7 +347,7 @@
       "path": "/hizmetler/su",
       "navLabel": "Su Yapıları & Arıtma",
       "serviceType": "Su Yapıları ve Arıtma İnşaatı",
-      "title": "Baraj, Su Deposu, Arıtma & Taşkın Koruma Yapıları | Kuzey Deniz İnşaat",
+      "title": "Su Yapıları, Arıtma & Baraj | Kuzey Deniz İnşaat",
       "description": "İleri biyolojik atık su arıtma tesisleri, içme suyu depoları, terfi merkezleri, göletler ve taşkın koruma tahkimatları.",
       "keywords": "su deposu inşaatı adana, atık su arıtma tesisi, taşkın koruma duvarı, baraj gölet taahhüt",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -361,7 +369,7 @@
       "path": "/hizmetler/ulasim",
       "navLabel": "Ulaşım & Karayolları",
       "serviceType": "Ulaşım ve Karayolu İnşaatı",
-      "title": "Karayolları, Köprü, Viyadük, Liman & Pist İnşaatı | Kuzey Deniz İnşaat",
+      "title": "Ulaşım, Köprü & Karayolları | Kuzey Deniz İnşaat",
       "description": "Karayolu BSK asfalt, köprü, viyadük, menfez, havalimanı pistleri ve liman rıhtım iskele yapıları.",
       "keywords": "karayolu asfalt müteahhidi, viyadük köprü inşaatı, liman iskele yapımı, sanat yapıları menfez",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -383,7 +391,7 @@
       "path": "/hizmetler/ticari",
       "navLabel": "Ticari Yapılar & Showroom",
       "serviceType": "Ticari Yapı İnşaatı",
-      "title": "AVM, Plaza, Showroom & Akaryakıt İstasyonu İnşaatı | Kuzey Deniz İnşaat",
+      "title": "Ticari Yapılar, Plaza & AVM | Kuzey Deniz İnşaat",
       "description": "Modern iş merkezleri, plazalar, araç showroomları, zincir marketler ve akaryakıt istasyonları anahtar teslim yapımı.",
       "keywords": "plaza iş merkezi inşaatı adana, araç showroom yapımı, akaryakıt istasyonu kanopi inşaatı, ticari yapı müteahhidi",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -397,7 +405,10 @@
         "Akaryakıt İstasyonları, Kanopi & Yeraltı Tank Havuzları",
         "A+ İklimlendirme, Yangın Otomasyonu & Alışveriş Merkezleri"
       ],
-      "relatedPaths": ["/projeler/kuzey-yildizi", "/projeler/poyraz-marin"]
+      "relatedPaths": [
+        "/projeler/kuzey-yildizi",
+        "/projeler/poyraz-marin"
+      ]
     },
     {
       "id": "srv-turizm",
@@ -428,7 +439,7 @@
       "path": "/hizmetler/tarim",
       "navLabel": "Tarım & Hayvancılık Yapıları",
       "serviceType": "Tarımsal Yapı İnşaatı",
-      "title": "Modern Sera, Silo, Çiftlik & Tarım Deposu İnşaatı | Kuzey Deniz İnşaat",
+      "title": "Sera, Silo & Tarım Yapıları | Kuzey Deniz İnşaat",
       "description": "Çukurova bölgesinde teknolojik sera kurulumları, besi çiftlikleri, hububat siloları ve tarımsal soğuk hava depoları.",
       "keywords": "sera inşaatı çukurova adana, besi çiftliği ahır inşaatı, hububat silosu beton temel, tarım deposu yapımı",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -450,7 +461,7 @@
       "path": "/hizmetler/cevre",
       "navLabel": "Çevre & Peyzaj Yapıları",
       "serviceType": "Çevre Düzenleme ve Peyzaj",
-      "title": "Millet Bahçeleri, Park, Spor Sahası & Peyzaj İnşaatı | Kuzey Deniz İnşaat",
+      "title": "Çevre, Peyzaj & Spor Sahası | Kuzey Deniz İnşaat",
       "description": "Millet bahçeleri, kentsel rekreasyon alanları, halı saha, tartan pist yürüyüş ve bisiklet yolları, çevre ihata düzenlemeleri.",
       "keywords": "millet bahçesi yapımı, park peyzaj müteahhidi adana, spor sahası tartan pist, çevre düzenleme taahhüt",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
@@ -465,7 +476,9 @@
         "EPDM Tartan Koşu Pisti, Bisiklet & Yürüyüş Parkurları",
         "Biyolojik Gölet, Botanik Bahçesi & Sosyal Donatı Binaları"
       ],
-      "relatedPaths": ["/projeler/yuregir-dis-hastanesi-tretuar"]
+      "relatedPaths": [
+        "/projeler/yuregir-dis-hastanesi-tretuar"
+      ]
     },
     {
       "id": "srv-kentsel",
@@ -489,7 +502,10 @@
         "Karbon Elyaf (CFRP) & Çelik Mantolama Güçlendirmesi",
         "Tescilli Kültür Varlıkları ve Kamu Binaları Kapsamlı Tadilatı"
       ],
-      "relatedPaths": ["/projeler/gecitli-saglik-ocagi-tadilati", "/projeler/kizildere-deprem-konutlari"]
+      "relatedPaths": [
+        "/projeler/gecitli-saglik-ocagi-tadilati",
+        "/projeler/kizildere-deprem-konutlari"
+      ]
     },
     {
       "id": "srv-ozel",
@@ -498,7 +514,7 @@
       "path": "/hizmetler/ozel",
       "navLabel": "Özel Yapılar & Data Center",
       "serviceType": "Özel Güvenlikli Yapı İnşaatı",
-      "title": "Data Center, Ar-Ge, Laboratuvar & Sığınak İnşaatları | Kuzey Deniz İnşaat",
+      "title": "Data Center & Özel Yapılar | Kuzey Deniz İnşaat",
       "description": "TIER-3/TIER-4 veri merkezleri (Data Center), laboratuvarlar, Ar-Ge merkezleri, sığınaklar ve yüksek güvenlikli özel yapılar.",
       "keywords": "data center inşaatı, veri merkezi yapımı, ar-ge laboratuvar binası, sığınak korugan inşaatı",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -589,14 +605,37 @@
       "path": "/projeler/ceyhan-ulus-saglik-ocagi",
       "navLabel": "Ceyhan Ulus Sağlık Ocağı",
       "title": "Ceyhan Ulus Sağlık Ocağı Yapımı | Kuzey Deniz İnşaat",
-      "description": "Adana Ceyhan Ulus Mahallesi anahtar teslim sağlık ocağı ve aile sağlığı merkezi yapım işi. C30/C35 betonarme karkas, medikal altyapı ve çevre düzenlemesiyle eksiksiz teslim edildi.",
+      "description": "Adana Ceyhan Ulus Mahallesi anahtar teslim sağlık ocağı ve aile sağlığı merkezi yapımı; C30/C35 betonarme, medikal altyapı ve çevre düzenlemesi.",
       "keywords": "ceyhan ulus sağlık ocağı, adana sağlık tesisi yapımı, kamu sağlık müteahhitliği, kuzey deniz inşaat referansları",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
       "ogImageAlt": "Ceyhan Ulus Sağlık Ocağı Yapımı — Kuzey Deniz İnşaat",
       "image": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
       "images": [
-        { "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg", "title": "Ceyhan Ulus Sağlık Ocağı Dış Görünüm", "caption": "Ceyhan Ulus Sağlık Ocağı tamamlanmış yapı görseli" },
-        { "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-2.jpg", "title": "Ceyhan Ulus Sağlık Ocağı İç Mekan", "caption": "Sağlık ocağı muayene ve ortak kullanım alanları" }
+        {
+          "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-1.jpg",
+          "title": "Ceyhan Ulus Sağlık Ocağı Dış Görünüm",
+          "caption": "Ceyhan Ulus Sağlık Ocağı tamamlanmış yapı görseli"
+        },
+        {
+          "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-2.jpg",
+          "title": "Ceyhan Ulus Sağlık Ocağı Görsel 2",
+          "caption": "Ceyhan Ulus Sağlık Ocağı saha ve yapı uygulaması"
+        },
+        {
+          "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-3.jpg",
+          "title": "Ceyhan Ulus Sağlık Ocağı Görsel 3",
+          "caption": "Ceyhan Ulus Sağlık Ocağı tamamlanan imalat detayı"
+        },
+        {
+          "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-5.jpg",
+          "title": "Ceyhan Ulus Sağlık Ocağı Görsel 4",
+          "caption": "Ceyhan Ulus Sağlık Ocağı mimari ve teknik uygulama"
+        },
+        {
+          "loc": "/images/projects/ceyhan-ulus-saglik-ocagi/foto-8.jpg",
+          "title": "Ceyhan Ulus Sağlık Ocağı Görsel 5",
+          "caption": "Ceyhan Ulus Sağlık Ocağı teslim edilen proje görseli"
+        }
       ],
       "heroBadge": "Kamu Sağlık Tesisi & Hizmet Binası",
       "h1": "Ceyhan Ulus Sağlık Ocağı Yapımı",
@@ -611,7 +650,10 @@
         "Engelli Erişilebilir Rampalar, Asansör & Hissedilebilir Zemin Kaplamaları",
         "Medikal Gaz, VRF İklimlendirme ve Otomatik Jeneratör Altyapısı"
       ],
-      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/bina-konut"]
+      "relatedPaths": [
+        "/hizmetler/kamu-muteahhitligi",
+        "/hizmetler/bina-konut"
+      ]
     },
     {
       "id": "prj-yuregir-dis-hastanesi-tretuar",
@@ -620,15 +662,38 @@
       "projectId": "prj-yuregir-dis-hastanesi-tretuar",
       "path": "/projeler/yuregir-dis-hastanesi-tretuar",
       "navLabel": "Yüreğir Diş Hastanesi Tretuar",
-      "title": "Yüreğir Diş Hastanesi Tretuar ve Onarım Yapımı | Kuzey Deniz İnşaat",
+      "title": "Yüreğir Diş Hastanesi Tretuar | Kuzey Deniz İnşaat",
       "description": "Yüreğir Ağız ve Diş Sağlığı Hastanesi tretuar kaplamaları, ambulans yolu güçlendirmesi, drenaj hatları ve bina onarım işleri eksiksiz teslim edilmiştir.",
       "keywords": "yüreğir diş hastanesi tretuar, hastane çevre onarımı, adana tretuar müteahhit, kamu altyapı taahhüt",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
       "ogImageAlt": "Yüreğir Diş Hastanesi Tretuar ve Onarım — Kuzey Deniz İnşaat",
       "image": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
       "images": [
-        { "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg", "title": "Yüreğir Diş Hastanesi Tretuar İmalatı", "caption": "Hastane yerleşkesi kilitli parke ve bordür imalatı" },
-        { "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-2.jpg", "title": "Yüreğir Diş Hastanesi Dış Saha Onarım", "caption": "Yaya yolu, drenaj ve çevre onarım çalışması" }
+        {
+          "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-1.jpg",
+          "title": "Yüreğir Diş Hastanesi Tretuar İmalatı",
+          "caption": "Hastane yerleşkesi tretuar ve onarım imalatı"
+        },
+        {
+          "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-2.jpg",
+          "title": "Yüreğir Diş Hastanesi Dış Saha Onarım",
+          "caption": "Yüreğir Diş Hastanesi yaya yolu ve çevre onarımı"
+        },
+        {
+          "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-3.jpg",
+          "title": "Yüreğir Diş Hastanesi Görsel 3",
+          "caption": "Yüreğir Diş Hastanesi tretuar ve saha çalışması"
+        },
+        {
+          "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-5.jpg",
+          "title": "Yüreğir Diş Hastanesi Görsel 4",
+          "caption": "Yüreğir Diş Hastanesi dış mekan onarım detayı"
+        },
+        {
+          "loc": "/images/projects/yuregir-dis-hastanesi-tretuar/foto-8.jpg",
+          "title": "Yüreğir Diş Hastanesi Görsel 5",
+          "caption": "Yüreğir Diş Hastanesi teslim edilen saha görseli"
+        }
       ],
       "heroBadge": "Hastane Altyapı, Tretuar & Onarım",
       "h1": "Yüreğir Diş Hastanesi Tretuar ve Onarım Yapımı",
@@ -643,7 +708,10 @@
         "Ambulans Yolu Ağır Yük Zemin Güçlendirmesi & Rogar Izgaraları",
         "Hastane Binası Çevre İzolasyon ve Dış Cephe Onarımları"
       ],
-      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/altyapi"]
+      "relatedPaths": [
+        "/hizmetler/kamu-muteahhitligi",
+        "/hizmetler/altyapi"
+      ]
     },
     {
       "id": "prj-gecitli-saglik-ocagi-tadilati",
@@ -652,15 +720,38 @@
       "projectId": "prj-gecitli-saglik-ocagi-tadilati",
       "path": "/projeler/gecitli-saglik-ocagi-tadilati",
       "navLabel": "Geçitli Sağlık Ocağı Tadilatı",
-      "title": "Yüreğir Geçitli Cumhuriyet Sağlık Ocağı Tadilatı | Kuzey Deniz İnşaat",
-      "description": "Adana Yüreğir Geçitli Cumhuriyet Mahallesi Aile Sağlığı Merkezi ve Sağlık Ocağı hizmet binasının iç/dış cephe, tesisat ve muayene odası modernizasyon işleri eksiksiz teslim edilmiştir.",
+      "title": "Geçitli Sağlık Ocağı Tadilatı | Kuzey Deniz İnşaat",
+      "description": "Yüreğir Geçitli Cumhuriyet Mahallesi Sağlık Ocağı ve ASM binasının iç/dış cephe, tesisat ve muayene odası modernizasyon işleri eksiksiz teslim edildi.",
       "keywords": "geçitli sağlık ocağı tadilatı, yüreğir sağlık tesisi onarım, adana kamu tadilat müteahhiti, kuzey deniz inşaat referansları",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg",
       "ogImageAlt": "Yüreğir Geçitli Sağlık Ocağı Tadilatı — Kuzey Deniz İnşaat",
       "image": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg",
       "images": [
-        { "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg", "title": "Geçitli Cumhuriyet Sağlık Ocağı Tadilat", "caption": "Yenilenmiş sağlık ocağı dış cephe ve girişi" },
-        { "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-2.jpg", "title": "Geçitli Sağlık Ocağı İç Mekan Modernizasyon", "caption": "Yenilenen muayene odaları ve iç mekanlar" }
+        {
+          "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-1.jpg",
+          "title": "Geçitli Cumhuriyet Sağlık Ocağı Tadilat",
+          "caption": "Geçitli Cumhuriyet Sağlık Ocağı tadilat görseli"
+        },
+        {
+          "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-2.jpg",
+          "title": "Geçitli Sağlık Ocağı Modernizasyon 2",
+          "caption": "Geçitli Sağlık Ocağı tadilat ve onarım uygulaması"
+        },
+        {
+          "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-4.jpg",
+          "title": "Geçitli Sağlık Ocağı Modernizasyon 3",
+          "caption": "Geçitli Sağlık Ocağı yenilenen yapı bölümü"
+        },
+        {
+          "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-6.jpg",
+          "title": "Geçitli Sağlık Ocağı Modernizasyon 4",
+          "caption": "Geçitli Sağlık Ocağı tadilat uygulama detayı"
+        },
+        {
+          "loc": "/images/projects/gecitli-saglik-ocagi-tadilati/foto-9.jpg",
+          "title": "Geçitli Sağlık Ocağı Modernizasyon 5",
+          "caption": "Geçitli Sağlık Ocağı teslim edilen proje görseli"
+        }
       ],
       "heroBadge": "Kamu Sağlık Tesisi & Bina Tadilatı",
       "h1": "Yüreğir Geçitli Cumhuriyet Sağlık Ocağı Tadilatı",
@@ -675,7 +766,10 @@
         "İç-Dış Cephe Boya, Mantolama ve Çatı İzolasyon Yenilemesi",
         "Sıhhi Tesisat, Elektrik, Yangın ve İklimlendirme Altyapısı"
       ],
-      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/kentsel"]
+      "relatedPaths": [
+        "/hizmetler/kamu-muteahhitligi",
+        "/hizmetler/kentsel"
+      ]
     },
     {
       "id": "prj-kizildere-deprem-konutlari",
@@ -691,8 +785,31 @@
       "ogImageAlt": "52 Adet Kızıldere Deprem Konutları — Kuzey Deniz İnşaat",
       "image": "/images/projects/kizildere-deprem-konutlari/foto-1.jpg",
       "images": [
-        { "loc": "/images/projects/kizildere-deprem-konutlari/foto-1.jpg", "title": "52 Adet Kızıldere Deprem Konutları Dış Cephe", "caption": "Teslim edilen afet ve deprem konutları genel görünüm" },
-        { "loc": "/images/projects/kizildere-deprem-konutlari/foto-5.jpg", "title": "Deprem Konutları İç Mekan Mutfak ve Yaşam Alanı", "caption": "Anahtar teslim tamamlanmış daire iç mekanları" }
+        {
+          "loc": "/images/projects/kizildere-deprem-konutlari/foto-1.jpg",
+          "title": "52 Adet Kızıldere Deprem Konutları",
+          "caption": "Teslim edilen afet ve deprem konutları genel görünüm"
+        },
+        {
+          "loc": "/images/projects/kizildere-deprem-konutlari/foto-3.jpg",
+          "title": "Kızıldere Deprem Konutları Görsel 2",
+          "caption": "52 adet Kızıldere Deprem Konutları saha ve yapı görseli"
+        },
+        {
+          "loc": "/images/projects/kizildere-deprem-konutlari/foto-5.jpg",
+          "title": "Kızıldere Deprem Konutları Görsel 3",
+          "caption": "Anahtar teslim tamamlanmış deprem konutu görseli"
+        },
+        {
+          "loc": "/images/projects/kizildere-deprem-konutlari/foto-8.jpg",
+          "title": "Kızıldere Deprem Konutları Görsel 4",
+          "caption": "Kızıldere Deprem Konutları tamamlanan imalat detayı"
+        },
+        {
+          "loc": "/images/projects/kizildere-deprem-konutlari/foto-12.jpg",
+          "title": "Kızıldere Deprem Konutları Görsel 5",
+          "caption": "Kızıldere Deprem Konutları teslim edilen proje görseli"
+        }
       ],
       "heroBadge": "Afet ve Deprem Konutları",
       "h1": "52 Adet Kızıldere Deprem Konutları İnşaatı",
@@ -707,7 +824,10 @@
         "Radye Jeneral Temel, C35 Yüksek Dayanımlı Betonarme & TBDY 2018 Uyumu",
         "Tamamlanmış Mutfak Mobilyaları, Banyo Donatıları & Çevre Düzenlemesi"
       ],
-      "relatedPaths": ["/hizmetler/kamu-muteahhitligi", "/hizmetler/bina-konut"]
+      "relatedPaths": [
+        "/hizmetler/kamu-muteahhitligi",
+        "/hizmetler/bina-konut"
+      ]
     },
     {
       "id": "prj-kuzey-panorama",
@@ -733,7 +853,9 @@
         "C40 Yüksek Dayanımlı Beton & Radye Jeneral Temel",
         "Her Daireye 2 Araçlık Kapalı Otopark & 7/24 Özel Güvenlik"
       ],
-      "relatedPaths": ["/hizmetler/bina-konut"]
+      "relatedPaths": [
+        "/hizmetler/bina-konut"
+      ]
     },
     {
       "id": "prj-poyraz-marin",
@@ -759,7 +881,10 @@
         "Fitness, Sauna, Lobi ve 7/24 Concierge Hizmeti",
         "Güneş Enerji Panelleri ile Ortak Alan Verimliliği"
       ],
-      "relatedPaths": ["/hizmetler/bina-konut", "/hizmetler/ticari"]
+      "relatedPaths": [
+        "/hizmetler/bina-konut",
+        "/hizmetler/ticari"
+      ]
     },
     {
       "id": "prj-kuzey-yildizi",
@@ -768,7 +893,7 @@
       "projectId": "prj-kuzey-yildizi",
       "path": "/projeler/kuzey-yildizi",
       "navLabel": "Kuzey Yıldızı Ticaret Merkezi",
-      "title": "Kuzey Yıldızı Ticaret Merkezi — Seyhan / Adana | Kuzey Deniz İnşaat",
+      "title": "Kuzey Yıldızı Ticaret Merkezi | Kuzey Deniz İnşaat",
       "description": "Adana Seyhan'da 48 modüler A+ ofis ve 14 kurumsal cadde mağazasından oluşan tam donanımlı iş merkezi ve plaza.",
       "keywords": "kuzey yıldızı ticaret merkezi, seyhan plaza ofis, adana ticari iş merkezi",
       "ogImage": "https://www.kuzeydenizinsaat.com.tr/images/logo.png",
@@ -785,7 +910,10 @@
         "%100 Yedeklemeli Jeneratör ve Kesintisiz Güç Altyapısı",
         "Konferans Salonu ve Kurumsal Lobi Yönetimi"
       ],
-      "relatedPaths": ["/hizmetler/ticari", "/hizmetler/endustriyel"]
+      "relatedPaths": [
+        "/hizmetler/ticari",
+        "/hizmetler/endustriyel"
+      ]
     },
     {
       "id": "prj-mavi-ufuk",
@@ -811,7 +939,9 @@
         "Şömine, Galeri Boşluğu ve Akıllı İklimlendirme",
         "Bohçalama Temel İzolasyonu ve Taşyünü Mantolama"
       ],
-      "relatedPaths": ["/hizmetler/bina-konut"]
+      "relatedPaths": [
+        "/hizmetler/bina-konut"
+      ]
     },
     {
       "id": "prj-kuzey-park",
@@ -837,7 +967,9 @@
         "Basketbol, Tenis Kortu ve Çocuk Oyun Alanları",
         "Isı ve Akustik Ses Yalıtımlı Duvar Sistemi"
       ],
-      "relatedPaths": ["/hizmetler/bina-konut"]
+      "relatedPaths": [
+        "/hizmetler/bina-konut"
+      ]
     },
     {
       "id": "prj-kuzey-vadi",
@@ -863,7 +995,10 @@
         "Yağmur Suyu Geri Kazanımı & Biyolojik Gölet",
         "Sosyal Kulüp Binası ve Geniş Yeşil Koridor"
       ],
-      "relatedPaths": ["/hizmetler/bina-konut", "/hizmetler/cevre"]
+      "relatedPaths": [
+        "/hizmetler/bina-konut",
+        "/hizmetler/cevre"
+      ]
     }
   ],
   "faqs": [

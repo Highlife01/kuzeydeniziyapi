@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BrandLogo } from '../components/BrandLogo';
 import { ContactFormCard } from '../components/ContactFormCard';
+import { FaqSection } from '../components/FaqSection';
 import { ProjectModal } from '../components/ProjectModal';
 import { PublicLayout } from '../components/PublicLayout';
 import { SEED_PROJECTS } from '../data/seedData';
@@ -843,6 +844,8 @@ export const HomePage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <FaqSection />
 
       <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />
     </PublicLayout>

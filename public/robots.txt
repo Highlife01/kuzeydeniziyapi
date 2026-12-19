@@ -139,6 +139,36 @@ Disallow: /yonetim
 Disallow: /api
 Disallow: /api/
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /panel
+Disallow: /admin
+Disallow: /yonetim
+Disallow: /api
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /panel
+Disallow: /admin
+Disallow: /yonetim
+Disallow: /api
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /panel
+Disallow: /admin
+Disallow: /yonetim
+Disallow: /api
+Disallow: /api/
+
 Sitemap: https://www.kuzeydenizinsaat.com.tr/sitemap.xml
 # LLMs & GEO Context: https://www.kuzeydenizinsaat.com.tr/llms.txt
 # Extended Reference: https://www.kuzeydenizinsaat.com.tr/llms-full.txt

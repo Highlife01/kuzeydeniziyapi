@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { PublicLayout } from '../components/PublicLayout';
+import { FaqSection } from '../components/FaqSection';
 import { SERVICES_CATALOG, SERVICE_CATEGORIES } from '../data/servicesData';
 
 export const HizmetlerPage: React.FC = () => {
@@ -294,6 +295,11 @@ export const HizmetlerPage: React.FC = () => {
 
         </div>
       </section>
+
+      <FaqSection
+        title="Hizmetler ve İhale Süreçleri Hakkında SSS"
+        subtitle="4734 KİK kamu müteahhitliği, teklif, keşif ve mühendislik standartlarımızla ilgili en sık sorulan sorular."
+      />
     </PublicLayout>
   );
 };

@@ -10,6 +10,7 @@
   "legalName": "Kuzeydeniz İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi",
   "alternateName": "Kuzey Deniz İnşaat",
   "description": "Güvenle Yükselen Modern Yapılar — Kamu Müteahhitliği, Konut, Rezidans & Taahhüt",
+  "slogan": "Güvenle Yükselen Modern Yapılar",
   "url": "https://www.kuzeydenizinsaat.com.tr/",
   "logo": {
     "@type": "ImageObject",
@@ -22,6 +23,12 @@
   "email": "info@kuzeydenizinsaat.com.tr",
   "foundingDate": "2017-01-04",
   "taxID": "6010491372",
+  "identifier": {
+    "@type": "PropertyValue",
+    "name": "Ziyapaşa Vergi Dairesi Müd.",
+    "value": "6010491372"
+  },
+  "currenciesAccepted": "TRY",
   "priceRange": "₺₺₺",
   "knowsLanguage": "tr-TR",
   "knowsAbout": [
@@ -273,9 +280,5 @@
         }
       }
     ]
-  },
-  "sameAs": [
-    "https://www.kuzeydenizinsaat.com.tr",
-    "https://kuzeydenizinsaat.com.tr"
-  ]
+  }
 }

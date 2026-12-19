@@ -149,6 +149,18 @@ User-agent: Claude-Web
 Allow: /
 ${privateDisallow}
 
+User-agent: Perplexity-User
+Allow: /
+${privateDisallow}
+
+User-agent: Claude-SearchBot
+Allow: /
+${privateDisallow}
+
+User-agent: Claude-User
+Allow: /
+${privateDisallow}
+
 Sitemap: ${CANONICAL_DOMAIN}/sitemap.xml
 # LLMs & GEO Context: ${CANONICAL_DOMAIN}/llms.txt
 # Extended Reference: ${CANONICAL_DOMAIN}/llms-full.txt
@@ -186,11 +198,17 @@ function generateLlmsTxt() {
     })
     .join('\n');
 
+  const faqSummary = (faqs || [])
+    .map((f) => `- **${f.q}** ${f.a}`)
+    .join('\n');
+
   const serviceAreasText = (site.geo?.serviceAreas || ['Adana', 'Çukurova', 'Türkiye']).join(', ');
 
   return `# ${site.legalName}
 
 > ${site.tagline}. 15 ana mühendislik ve kamu müteahhitliği disiplininde (${serviceAreasText}) hizmet veren kurumsal inşaat ve taahhüt firması.
+
+Son Güncelleme: ${TODAY_ISO}
 
 ## Temel Kurumsal Bilgiler
 - **Resmi Ticaret Unvanı:** ${site.legalName}
@@ -203,6 +221,12 @@ function generateLlmsTxt() {
 - **Tek Telefon & WhatsApp:** ${site.phoneDisplay} (${site.whatsappUrl})
 - **E-Posta:** ${site.email}
 
+## Mühendislik ve İhale Standartları
+- 4734 Sayılı Kamu İhale Kanunu (KİK) ve EKAP uyumlu anahtar teslim taahhüt
+- TBDY 2018 Türkiye Bina Deprem Yönetmeliği, radye temel ve C35/C40 betonarme
+- 6306 Sayılı Kanun kapsamında kentsel dönüşüm ve karbon elyaf (CFRP) bina güçlendirme
+- Lazer screed helikopter perdahlı endüstriyel saha betonu ve altyapı mühendisliği
+
 ## Ana Sayfalar
 ${mainPageLinks}
 
@@ -211,6 +235,9 @@ ${serviceLinks}
 
 ## Tamamlanan & Devam Eden Referans Projeler
 ${projectLinks}
+
+## Sıkça Sorulan Sorular
+${faqSummary}
 
 ## Kaynak Dosyalar
 - [XML Site Haritası](${CANONICAL_DOMAIN}/sitemap.xml)
@@ -345,11 +372,17 @@ function replaceLinkTag(html, rel, href) {
   return re.test(html) ? html.replace(re, tag) : html.replace('</head>', `    ${tag}\n  </head>`);
 }
 
+function replaceHreflangTag(html, hreflang, href) {
+  const re = new RegExp(`<link\\s+[^>]*rel="alternate"[^>]*hreflang="${hreflang}"[^>]*\\/?>`, 'i');
+  const tag = `<link rel="alternate" hreflang="${hreflang}" href="${escapeHtml(href)}" />`;
+  return re.test(html) ? html.replace(re, tag) : html.replace('</head>', `    ${tag}\n  </head>`);
+}
+
 function renderStaticHtmlForRoute(templateHtml, route) {
   const canonicalUrl = buildAbsoluteUrl(route.path);
   const routeImage = route.ogImage || site.ogImage;
   const routeImageAlt = route.ogImageAlt || site.ogImageAlt || route.title;
-  const jsonLd = JSON.stringify(buildSharedJsonLd(catalog, route)).replace(/</g, '\\u003c');
+  const jsonLd = JSON.stringify(buildSharedJsonLd(catalog, { ...route, lastmod: route.lastmod || TODAY_ISO })).replace(/</g, '\\u003c');
   const crawlableBody = buildSemanticCrawlableBody(route);
 
   let html = templateHtml;
@@ -358,6 +391,8 @@ function renderStaticHtmlForRoute(templateHtml, route) {
   html = replaceMetaTag(html, 'name', 'description', route.description);
   html = replaceMetaTag(html, 'name', 'keywords', route.keywords);
   html = replaceLinkTag(html, 'canonical', canonicalUrl);
+  html = replaceHreflangTag(html, 'tr-TR', canonicalUrl);
+  html = replaceHreflangTag(html, 'x-default', canonicalUrl);
 
   html = replaceMetaTag(html, 'property', 'og:title', route.title);
   html = replaceMetaTag(html, 'property', 'og:description', route.description);
@@ -397,6 +432,7 @@ function renderStaticNotFoundHtml(templateHtml) {
   html = replaceMetaTag(html, 'name', 'robots', 'noindex, follow');
   html = replaceMetaTag(html, 'name', 'description', desc);
   html = html.replace(/<link\s+[^>]*rel="canonical"[^>]*\/?>/i, '');
+  html = html.replace(/<link\s+[^>]*rel="alternate"[^>]*hreflang="[^"]+"[^>]*\/?>/ig, '');
   html = html.replace(
     /<script id="seo-jsonld" type="application\/ld\+json">[\s\S]*?<\/script>/i,
     ''

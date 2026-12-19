@@ -87,7 +87,13 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                     : 'border-slate-700 opacity-65 hover:opacity-100'
                 }`}
               >
-                <img src={img} alt="" className="w-full h-full object-cover" />
+                <img
+                  src={img}
+                  alt={`${project.title} — Önizleme ${idx + 1}`}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover"
+                />
               </button>
             ))}
           </div>

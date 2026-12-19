@@ -23,7 +23,10 @@ function upsertMeta(attrName: 'name' | 'property', attrValue: string, content: s
 }
 
 function upsertLink(rel: string, href: string, extra?: Record<string, string>) {
-  let el = document.head.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`);
+  const selector = extra?.hreflang
+    ? `link[rel="${rel}"][hreflang="${extra.hreflang}"]`
+    : `link[rel="${rel}"]`;
+  let el = document.head.querySelector<HTMLLinkElement>(selector);
   if (!el) {
     el = document.createElement('link');
     el.setAttribute('rel', rel);
@@ -46,6 +49,7 @@ export function useDocumentSeo({ route, isPrivatePanel, isNotFound }: DocumentSe
         'Aradığınız sayfa bulunamadı. Ana sayfa, faaliyet alanları veya referans projelerimizden devam edebilirsiniz.'
       );
       document.head.querySelector('link[rel="canonical"]')?.remove();
+      document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.remove());
       const jsonLdEl = document.getElementById('seo-jsonld');
       if (jsonLdEl) jsonLdEl.textContent = '{}';
       return;
@@ -83,6 +87,8 @@ export function useDocumentSeo({ route, isPrivatePanel, isNotFound }: DocumentSe
     upsertMeta('name', 'ICBM', `${SEO_SITE.geo.lat}, ${SEO_SITE.geo.lng}`);
 
     upsertLink('canonical', canonicalUrl);
+    upsertLink('alternate', canonicalUrl, { hreflang: 'tr-TR' });
+    upsertLink('alternate', canonicalUrl, { hreflang: 'x-default' });
     upsertLink('sitemap', `${SEO_SITE.url}/sitemap.xml`, {
       type: 'application/xml',
       title: 'Sitemap',

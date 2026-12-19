@@ -23,13 +23,20 @@ export interface SeoRouteConfig {
   leadSummary: string;
   changefreq: string;
   priority: string;
+  lastmod?: string;
   highlights?: string[];
   sections?: { heading: string; summary: string; bullets: string[] }[];
   relatedPaths?: string[];
 }
 
+export interface SeoFaqItem {
+  q: string;
+  a: string;
+}
+
 export const SEO_SITE = catalog.site;
 export const SEO_ROUTES = catalog.routes as SeoRouteConfig[];
+export const SEO_FAQS = (catalog.faqs || []) as SeoFaqItem[];
 
 export function normalizePathname(raw: string): string {
   if (!raw || raw === '/' || raw === '/index.html') return '/';

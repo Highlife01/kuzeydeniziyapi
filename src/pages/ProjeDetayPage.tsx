@@ -109,6 +109,8 @@ export const ProjeDetayPage: React.FC = () => {
                     <img
                       src={src}
                       alt={`${liveProject?.title || effectiveRoute.h1} — Görsel ${idx + 1}`}
+                      loading={idx === 0 ? 'eager' : 'lazy'}
+                      decoding={idx === 0 ? 'sync' : 'async'}
                       className={`w-full object-cover ${idx === 0 ? 'h-[400px]' : 'h-56'}`}
                     />
                   </div>
