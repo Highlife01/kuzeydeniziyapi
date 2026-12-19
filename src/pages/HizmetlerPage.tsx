@@ -33,7 +33,7 @@ export const HizmetlerPage: React.FC = () => {
       <section className="relative py-20 bg-[#042A53] border-b-4 border-[#F25C05] overflow-hidden text-white">
         <div className="absolute inset-0 blueprint-grid-dark opacity-40 pointer-events-none" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#F7941D] text-xs font-black uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#FFB347] text-xs font-black uppercase tracking-widest">
             <i className="fa-solid fa-shapes" />
             <span>15 Mühendislik Disiplini &amp; Kamu Müteahhitliği</span>
           </div>
@@ -47,22 +47,22 @@ export const HizmetlerPage: React.FC = () => {
           </p>
 
           {/* Quick Metrics Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-4 border-t border-white/15">
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
-              <span className="text-2xl sm:text-3xl font-black text-[#F7941D] block">15</span>
-              <span className="text-xs text-slate-300 font-bold uppercase tracking-wider">Hizmet Disiplini</span>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-4 border-t border-white/30">
+            <div className="bg-white/10 border border-white/30 rounded-2xl p-4">
+              <span className="text-2xl sm:text-3xl font-black text-[#FFB347] block">15</span>
+              <span className="text-xs text-slate-100 font-bold uppercase tracking-wider">Hizmet Disiplini</span>
             </div>
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
-              <span className="text-2xl sm:text-3xl font-black text-sky-400 block">200+</span>
-              <span className="text-xs text-slate-300 font-bold uppercase tracking-wider">İmalat &amp; İş Kalemi</span>
+            <div className="bg-white/10 border border-white/30 rounded-2xl p-4">
+              <span className="text-2xl sm:text-3xl font-black text-sky-200 block">200+</span>
+              <span className="text-xs text-slate-100 font-bold uppercase tracking-wider">İmalat &amp; İş Kalemi</span>
             </div>
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
-              <span className="text-2xl sm:text-3xl font-black text-emerald-400 block">4734 KİK</span>
-              <span className="text-xs text-slate-300 font-bold uppercase tracking-wider">Kamu İhale &amp; EKAP</span>
+            <div className="bg-white/10 border border-white/30 rounded-2xl p-4">
+              <span className="text-2xl sm:text-3xl font-black text-emerald-300 block">4734 KİK</span>
+              <span className="text-xs text-slate-100 font-bold uppercase tracking-wider">Kamu İhale &amp; EKAP</span>
             </div>
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
-              <span className="text-2xl sm:text-3xl font-black text-[#F25C05] block">TBDY 2018</span>
-              <span className="text-xs text-slate-300 font-bold uppercase tracking-wider">Deprem Yönetmeliği</span>
+            <div className="bg-white/10 border border-white/30 rounded-2xl p-4">
+              <span className="text-2xl sm:text-3xl font-black text-[#FFB347] block">TBDY 2018</span>
+              <span className="text-xs text-slate-100 font-bold uppercase tracking-wider">Deprem Yönetmeliği</span>
             </div>
           </div>
         </div>
@@ -85,7 +85,7 @@ export const HizmetlerPage: React.FC = () => {
                     className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider whitespace-nowrap transition-all shadow-xs ${
                       selectedCategory === cat.id
                         ? 'bg-[#042A53] text-white shadow-md'
-                        : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                        : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-300'
                     }`}
                   >
                     <i className={cat.icon} />
@@ -96,18 +96,18 @@ export const HizmetlerPage: React.FC = () => {
 
               {/* Search Box */}
               <div className="relative min-w-[260px] md:w-80">
-                <i className="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs" />
+                <i className="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-700 text-xs" />
                 <input
                   type="text"
                   placeholder="Hizmet veya imalat kalemi ara..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-9 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 text-xs font-semibold placeholder:text-slate-400 focus:outline-none focus:border-[#F25C05] shadow-xs"
+                  className="w-full pl-9 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 text-xs font-semibold placeholder:text-slate-700 focus:outline-none focus:border-[#F25C05] shadow-xs"
                 />
               </div>
             </div>
 
-            <div className="text-xs text-slate-500 font-semibold flex items-center justify-between">
+            <div className="text-xs text-slate-700 font-semibold flex items-center justify-between">
               <span>Toplam {filteredServices.length} hizmet disiplini listeleniyor.</span>
               {(selectedCategory !== 'all' || searchQuery) && (
                 <button
@@ -116,7 +116,7 @@ export const HizmetlerPage: React.FC = () => {
                     setSelectedCategory('all');
                     setSearchQuery('');
                   }}
-                  className="text-[#F25C05] hover:underline font-bold"
+                  className="text-[#9A3412] hover:underline font-bold"
                 >
                   Filtreleri Temizle
                 </button>
@@ -132,13 +132,13 @@ export const HizmetlerPage: React.FC = () => {
                 <article
                   key={srv.id}
                   id={srv.id}
-                  className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-lg hover:shadow-2xl transition-all"
+                  className="bg-white rounded-3xl border border-slate-300 p-6 sm:p-10 shadow-lg hover:shadow-2xl transition-all"
                 >
                   <div className="grid lg:grid-cols-12 gap-8 items-start">
                     {/* Left: Main info */}
                     <div className="lg:col-span-7 space-y-4">
                       <div className="flex flex-wrap items-center gap-2.5">
-                        <span className="inline-block px-3.5 py-1 rounded-full bg-[#FFF4EC] text-[#F25C05] text-xs font-black uppercase tracking-widest">
+                        <span className="inline-block px-3.5 py-1 rounded-full bg-[#FFF0E5] text-[#9A3412] border border-[#C2410C]/40 text-xs font-black uppercase tracking-widest">
                           {srv.badge}
                         </span>
                         <span className="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-mono font-bold">
@@ -146,22 +146,22 @@ export const HizmetlerPage: React.FC = () => {
                         </span>
                       </div>
 
-                      <h2 className="text-2xl sm:text-3xl font-black text-[#042A53] leading-snug">
+                      <h2 className="text-2xl sm:text-3xl font-black text-[#021B36] leading-snug">
                         {srv.title}
                       </h2>
 
-                      <p className="text-slate-600 leading-relaxed text-sm sm:text-base font-normal">
+                      <p className="text-slate-700 leading-relaxed text-sm sm:text-base font-normal">
                         {srv.shortDesc}
                       </p>
 
-                      <p className="text-slate-700 leading-relaxed text-xs sm:text-sm bg-slate-50 border border-slate-200/80 p-4 rounded-2xl">
+                      <p className="text-slate-700 leading-relaxed text-xs sm:text-sm bg-slate-50 border border-slate-300 p-4 rounded-2xl">
                         {srv.detailedText}
                       </p>
 
                       <div className="pt-2 flex flex-wrap gap-3 items-center">
                         <Link
                           to={`/hizmetler/${srv.id}`}
-                          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-[#042A53]/20 hover:border-[#F25C05] text-[#042A53] hover:text-[#F25C05] font-bold text-xs uppercase tracking-wider transition shadow-xs"
+                          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-[#042A53]/20 hover:border-[#C2410C] text-[#021B36] hover:text-[#9A3412] font-bold text-xs uppercase tracking-wider transition shadow-xs"
                         >
                           <i className="fa-solid fa-up-right-from-square" />
                           <span>Detay Sayfası</span>
@@ -169,7 +169,7 @@ export const HizmetlerPage: React.FC = () => {
 
                         <Link
                           to={`/iletisim?hizmet=${encodeURIComponent(srv.title)}`}
-                          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#F25C05] hover:brightness-110 text-white font-bold text-xs uppercase tracking-wider transition shadow-md"
+                          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#D14800] to-[#9A3412] hover:brightness-110 text-white font-bold text-xs uppercase tracking-wider transition shadow-md"
                         >
                           <span>Teklif &amp; Keşif İste</span>
                           <i className="fa-solid fa-arrow-right" />
@@ -187,7 +187,7 @@ export const HizmetlerPage: React.FC = () => {
                     </div>
 
                     {/* Right: Technical Highlights Box */}
-                    <div className="lg:col-span-5 bg-gradient-to-br from-slate-50 to-slate-100 rounded-2xl p-6 border border-slate-200/90 space-y-4">
+                    <div className="lg:col-span-5 bg-gradient-to-br from-slate-50 to-slate-100 rounded-2xl p-6 border border-slate-300 space-y-4">
                       <div className="flex items-center gap-3">
                         <div
                           className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${srv.color} text-white flex items-center justify-center text-xl shadow-md`}
@@ -195,10 +195,10 @@ export const HizmetlerPage: React.FC = () => {
                           <i className={srv.icon} />
                         </div>
                         <div>
-                          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500 block">
+                          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-700 block">
                             MÜHENDİSLİK STANDARDI
                           </span>
-                          <h3 className="text-sm font-black text-[#042A53] uppercase tracking-wide">
+                          <h3 className="text-sm font-black text-[#021B36] uppercase tracking-wide">
                             Teknik Standartlar &amp; Şartname
                           </h3>
                         </div>
@@ -206,8 +206,8 @@ export const HizmetlerPage: React.FC = () => {
 
                       <ul className="space-y-2.5 pt-1">
                         {srv.bullets.map((b, idx) => (
-                          <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#042A53] font-medium leading-relaxed">
-                            <i className="fa-solid fa-circle-check text-[#F25C05] mt-1 shrink-0 text-sm" />
+                          <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#021B36] font-medium leading-relaxed">
+                            <i className="fa-solid fa-circle-check text-[#9A3412] mt-1 shrink-0 text-sm" />
                             <span>{b}</span>
                           </li>
                         ))}
@@ -217,20 +217,20 @@ export const HizmetlerPage: React.FC = () => {
 
                   {/* Expandable Items Section */}
                   {isExpanded && (
-                    <div className="mt-8 pt-6 border-t border-slate-200 space-y-4 animate-fadeIn">
+                    <div className="mt-8 pt-6 border-t border-slate-300 space-y-4 animate-fadeIn">
                       <div className="flex items-center justify-between">
-                        <h4 className="text-xs font-black uppercase tracking-widest text-[#042A53] flex items-center gap-2">
-                          <i className="fa-solid fa-layer-group text-[#F25C05]" />
+                        <h4 className="text-xs font-black uppercase tracking-widest text-[#021B36] flex items-center gap-2">
+                          <i className="fa-solid fa-layer-group text-[#9A3412]" />
                           <span>Bu Disiplin Kapsamındaki İmalat ve Taahhüt Kalemleri:</span>
                         </h4>
-                        <span className="text-xs font-mono font-bold text-slate-500">{srv.items.length} Kalem</span>
+                        <span className="text-xs font-mono font-bold text-slate-700">{srv.items.length} Kalem</span>
                       </div>
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5">
                         {srv.items.map((item, idx) => (
                           <div
                             key={idx}
-                            className="bg-white border border-slate-200/90 hover:border-[#F25C05] rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2 transition shadow-xs"
+                            className="bg-white border border-slate-300 hover:border-[#C2410C] rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2 transition shadow-xs"
                           >
                             <i className="fa-solid fa-check text-emerald-500 text-[10px] shrink-0" />
                             <span className="truncate">{item}</span>
@@ -244,10 +244,10 @@ export const HizmetlerPage: React.FC = () => {
             })}
 
             {filteredServices.length === 0 && (
-              <div className="bg-white rounded-3xl border border-slate-200 p-12 text-center space-y-3">
-                <i className="fa-solid fa-circle-question text-4xl text-slate-400" />
-                <h3 className="text-lg font-bold text-[#042A53]">Aradığınız kriterlere uygun hizmet bulunamadı.</h3>
-                <p className="text-sm text-slate-500">Lütfen arama teriminizi değiştirin veya tüm kategorileri görüntüleyin.</p>
+              <div className="bg-white rounded-3xl border border-slate-300 p-12 text-center space-y-3">
+                <i className="fa-solid fa-circle-question text-4xl text-slate-700" />
+                <h3 className="text-lg font-bold text-[#021B36]">Aradığınız kriterlere uygun hizmet bulunamadı.</h3>
+                <p className="text-sm text-slate-700">Lütfen arama teriminizi değiştirin veya tüm kategorileri görüntüleyin.</p>
                 <button
                   type="button"
                   onClick={() => {
@@ -263,8 +263,8 @@ export const HizmetlerPage: React.FC = () => {
           </div>
 
           {/* Bottom CTA */}
-          <div className="bg-gradient-to-br from-[#042A53] via-[#06376B] to-[#021B36] rounded-3xl p-8 sm:p-12 text-white border-2 border-[#F25C05]/40 shadow-2xl space-y-6 text-center">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-[#F25C05] text-white text-xs font-black uppercase tracking-widest">
+          <div className="bg-gradient-to-br from-[#042A53] via-[#06376B] to-[#021B36] rounded-3xl p-8 sm:p-12 text-white border-2 border-[#FFB347]/60 shadow-2xl space-y-6 text-center">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-[#B83D00] text-white text-xs font-black uppercase tracking-widest">
               7/24 Şantı̇ye &amp; Teklif Hattı
             </span>
             <h2 className="text-2xl sm:text-4xl font-black max-w-3xl mx-auto leading-tight">
@@ -277,7 +277,7 @@ export const HizmetlerPage: React.FC = () => {
             <div className="flex flex-wrap gap-4 justify-center items-center pt-2">
               <Link
                 to="/iletisim"
-                className="px-8 py-4 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#F25C05] hover:brightness-110 text-white font-black text-sm uppercase tracking-wider shadow-lg transition"
+                className="px-8 py-4 rounded-xl bg-gradient-to-r from-[#D14800] to-[#9A3412] hover:brightness-110 text-white font-black text-sm uppercase tracking-wider shadow-lg transition"
               >
                 Online Teklif Formu
               </Link>

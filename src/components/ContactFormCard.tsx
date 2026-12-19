@@ -25,9 +25,9 @@ export const ContactFormCard: React.FC<ContactFormCardProps> = ({
   const [successInfo, setSuccessInfo] = useState<{ id: string; cloudSaved: boolean } | null>(null);
 
   const inputCls =
-    'w-full px-4 py-3.5 rounded-xl bg-white border-2 border-slate-200 focus:outline-none focus:border-[#0068C9] focus:ring-2 focus:ring-[#0068C9]/20 text-[#042A53] placeholder-slate-400 text-sm font-medium transition shadow-sm';
+    'w-full px-4 py-3.5 rounded-xl bg-white border-2 border-slate-400 focus:outline-none focus:border-[#004A94] focus:ring-2 focus:ring-[#004A94]/25 text-[#021B36] placeholder-slate-600 text-sm font-medium transition shadow-sm';
 
-  const labelCls = 'block text-xs font-extrabold uppercase tracking-wider text-[#042A53] mb-2';
+  const labelCls = 'block text-xs font-extrabold uppercase tracking-wider text-[#021B36] mb-2';
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -195,7 +195,7 @@ export const ContactFormCard: React.FC<ContactFormCardProps> = ({
       <button
         type="submit"
         disabled={submitting}
-        className="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-[#F7941D] to-[#F25C05] hover:brightness-110 disabled:opacity-60 text-white font-black text-base py-4 px-8 rounded-2xl shadow-lg shadow-orange-500/25 transition"
+        className="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-[#D14800] to-[#9A3412] hover:brightness-110 disabled:opacity-60 text-white font-black text-base py-4 px-8 rounded-2xl shadow-lg shadow-orange-900/30 transition"
       >
         <i className={`fa-solid ${submitting ? 'fa-spinner fa-spin' : 'fa-paper-plane'}`} />
         <span>{submitting ? 'İletiliyor...' : submitLabel}</span>

@@ -69,13 +69,13 @@ export const ProjeDetayPage: React.FC = () => {
 
   return (
     <PublicLayout>
-      <section className="relative py-16 sm:py-20 bg-[#070d1e] border-b-2 border-slate-800 overflow-hidden">
+      <section className="relative py-16 sm:py-20 bg-[#070d1e] border-b-2 border-slate-600 overflow-hidden">
         <div className="absolute inset-0 opacity-30 dot-pattern pointer-events-none" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <nav aria-label="İçerik Yolu" className="text-xs font-bold text-slate-400 flex items-center gap-2 flex-wrap">
-            <Link to="/" className="hover:text-blue-400 transition">Ana Sayfa</Link>
+          <nav aria-label="İçerik Yolu" className="text-xs font-bold text-slate-200 flex items-center gap-2 flex-wrap">
+            <Link to="/" className="hover:text-sky-300 transition">Ana Sayfa</Link>
             <span>/</span>
-            <Link to="/projeler" className="hover:text-blue-400 transition">Projelerimiz</Link>
+            <Link to="/projeler" className="hover:text-sky-300 transition">Projelerimiz</Link>
             <span>/</span>
             <span className="text-emerald-300">{effectiveRoute.navLabel}</span>
           </nav>
@@ -88,7 +88,7 @@ export const ProjeDetayPage: React.FC = () => {
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white max-w-5xl leading-tight">
             {liveProject?.title || effectiveRoute.h1}
           </h1>
-          <p className="text-slate-300 max-w-3xl text-base sm:text-lg leading-relaxed font-medium">
+          <p className="text-slate-100 max-w-3xl text-base sm:text-lg leading-relaxed font-medium">
             {liveProject?.description || effectiveRoute.leadSummary}
           </p>
         </div>
@@ -102,7 +102,7 @@ export const ProjeDetayPage: React.FC = () => {
                 {gallery.map((src, idx) => (
                   <div
                     key={src}
-                    className={`rounded-3xl overflow-hidden border-2 border-slate-700 shadow-2xl ${
+                    className={`rounded-3xl overflow-hidden border-2 border-slate-500 shadow-2xl ${
                       idx === 0 ? 'sm:col-span-2' : ''
                     }`}
                   >
@@ -119,12 +119,12 @@ export const ProjeDetayPage: React.FC = () => {
             )}
 
             {liveProject?.highlights && liveProject.highlights.length > 0 && (
-              <div className="p-8 rounded-3xl bg-[#0b1329] border-2 border-slate-700 space-y-4">
+              <div className="p-8 rounded-3xl bg-[#0b1329] border-2 border-slate-500 space-y-4">
                 <h2 className="text-2xl font-black text-white">Proje Kapsamında Yapılan İşler</h2>
                 <ul className="space-y-3">
                   {liveProject.highlights.map((h, i) => (
                     <li key={i} className="flex items-start gap-3 text-sm text-slate-200 leading-relaxed">
-                      <i className="fa-solid fa-circle-check text-emerald-400 mt-1 shrink-0" />
+                      <i className="fa-solid fa-circle-check text-emerald-300 mt-1 shrink-0" />
                       <span>{h}</span>
                     </li>
                   ))}
@@ -133,13 +133,13 @@ export const ProjeDetayPage: React.FC = () => {
             )}
 
             {liveProject?.milestones && liveProject.milestones.length > 0 && (
-              <div className="p-8 rounded-3xl bg-[#070d1e] border-2 border-slate-800 space-y-4">
+              <div className="p-8 rounded-3xl bg-[#070d1e] border-2 border-slate-600 space-y-4">
                 <h2 className="text-xl sm:text-2xl font-black text-white">Uygulama Aşamaları</h2>
                 <div className="space-y-3">
                   {liveProject.milestones.map((m) => (
                     <div
                       key={m.id}
-                      className="flex items-center justify-between gap-3 p-4 rounded-2xl bg-[#0b1329] border border-slate-700"
+                      className="flex items-center justify-between gap-3 p-4 rounded-2xl bg-[#0b1329] border border-slate-500"
                     >
                       <span className="text-sm font-bold text-slate-200">{m.title}</span>
                       <span className="px-3 py-1 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-300 text-xs font-black shrink-0">
@@ -153,55 +153,55 @@ export const ProjeDetayPage: React.FC = () => {
           </div>
 
           <aside className="lg:col-span-5 space-y-6">
-            <div className="p-7 rounded-3xl bg-[#0b1329] border-2 border-slate-700 space-y-4">
+            <div className="p-7 rounded-3xl bg-[#0b1329] border-2 border-slate-500 space-y-4">
               <h2 className="text-lg font-black text-white">Proje Künyesi</h2>
               <dl className="space-y-3 text-sm">
-                <div className="flex justify-between gap-4 border-b border-slate-800 pb-2">
-                  <dt className="text-slate-400 font-semibold">Proje Kodu</dt>
+                <div className="flex justify-between gap-4 border-b border-slate-600 pb-2">
+                  <dt className="text-slate-200 font-semibold">Proje Kodu</dt>
                   <dd className="text-white font-black">{liveProject?.code || 'Referans'}</dd>
                 </div>
-                <div className="flex justify-between gap-4 border-b border-slate-800 pb-2">
-                  <dt className="text-slate-400 font-semibold">Kurum / İşveren</dt>
+                <div className="flex justify-between gap-4 border-b border-slate-600 pb-2">
+                  <dt className="text-slate-200 font-semibold">Kurum / İşveren</dt>
                   <dd className="text-white font-bold text-right">{liveProject?.client || effectiveRoute.client}</dd>
                 </div>
-                <div className="flex justify-between gap-4 border-b border-slate-800 pb-2">
-                  <dt className="text-slate-400 font-semibold">Konum</dt>
+                <div className="flex justify-between gap-4 border-b border-slate-600 pb-2">
+                  <dt className="text-slate-200 font-semibold">Konum</dt>
                   <dd className="text-white font-bold">{liveProject?.location || effectiveRoute.location}</dd>
                 </div>
-                <div className="flex justify-between gap-4 border-b border-slate-800 pb-2">
-                  <dt className="text-slate-400 font-semibold">Uzmanlık Alanı</dt>
+                <div className="flex justify-between gap-4 border-b border-slate-600 pb-2">
+                  <dt className="text-slate-200 font-semibold">Uzmanlık Alanı</dt>
                   <dd className="text-blue-300 font-bold text-right">{liveProject?.area || effectiveRoute.heroBadge}</dd>
                 </div>
                 <div className="flex justify-between gap-4">
-                  <dt className="text-slate-400 font-semibold">Durum</dt>
-                  <dd className="text-emerald-400 font-black">{liveProject?.statusBadge || effectiveRoute.statusLabel} (%{liveProject?.progress ?? 100})</dd>
+                  <dt className="text-slate-200 font-semibold">Durum</dt>
+                  <dd className="text-emerald-300 font-black">{liveProject?.statusBadge || effectiveRoute.statusLabel} (%{liveProject?.progress ?? 100})</dd>
                 </div>
               </dl>
             </div>
 
             {related.length > 0 && (
-              <div className="p-6 rounded-3xl bg-[#0b1329] border-2 border-slate-700 space-y-3">
-                <h3 className="text-sm font-black uppercase tracking-widest text-blue-400">
+              <div className="p-6 rounded-3xl bg-[#0b1329] border-2 border-slate-500 space-y-3">
+                <h3 className="text-sm font-black uppercase tracking-widest text-sky-300">
                   İlgili Faaliyet Alanı
                 </h3>
                 {related.map((rel) => rel && (
                   <Link
                     key={rel.path}
                     to={rel.path}
-                    className="block p-4 rounded-2xl bg-[#070d1e] border border-slate-700 hover:border-blue-400 transition space-y-1"
+                    className="block p-4 rounded-2xl bg-[#070d1e] border border-slate-500 hover:border-blue-400 transition space-y-1"
                   >
                     <div className="text-sm font-black text-white">{rel.navLabel}</div>
-                    <p className="text-xs text-slate-400">{rel.description}</p>
+                    <p className="text-xs text-slate-200">{rel.description}</p>
                   </Link>
                 ))}
               </div>
             )}
 
             <div className="p-7 rounded-3xl bg-gradient-to-br from-blue-950/90 to-[#0b1329] border-2 border-blue-500/50 space-y-4">
-              <div className="text-xs font-black uppercase tracking-widest text-amber-400">
+              <div className="text-xs font-black uppercase tracking-widest text-[#FFB347]">
                 Benzer Projeniz Mi Var?
               </div>
-              <p className="text-sm text-slate-300 leading-relaxed">
+              <p className="text-sm text-slate-100 leading-relaxed">
                 Keşif, metraj ve ihale hazırlığı için bizimle iletişime geçebilirsiniz.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">

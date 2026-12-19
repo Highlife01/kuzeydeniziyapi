@@ -84,7 +84,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                 className={`h-14 w-24 shrink-0 rounded-xl overflow-hidden border-2 transition ${
                   idx === activeImage
                     ? 'border-blue-400 shadow-lg shadow-blue-500/30'
-                    : 'border-slate-700 opacity-65 hover:opacity-100'
+                    : 'border-slate-500 opacity-65 hover:opacity-100'
                 }`}
               >
                 <img
@@ -103,29 +103,29 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
         <div className="p-6 sm:p-8 space-y-6">
           {/* 3-Column Spec Strip */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div className="p-4 rounded-2xl bg-[#070d1e] border border-slate-700">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">
+            <div className="p-4 rounded-2xl bg-[#070d1e] border border-slate-500">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-200 mb-1">
                 Lokasyon
               </div>
               <div className="text-sm font-black text-white flex items-center gap-2">
-                <i className="fa-solid fa-location-dot text-blue-400" />
+                <i className="fa-solid fa-location-dot text-sky-300" />
                 {project.location}
               </div>
             </div>
-            <div className="p-4 rounded-2xl bg-[#070d1e] border border-slate-700">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">
+            <div className="p-4 rounded-2xl bg-[#070d1e] border border-slate-500">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-200 mb-1">
                 Proje Alanı
               </div>
               <div className="text-sm font-black text-white flex items-center gap-2">
-                <i className="fa-solid fa-ruler-combined text-amber-400" />
+                <i className="fa-solid fa-ruler-combined text-[#FFB347]" />
                 {project.area}
               </div>
             </div>
-            <div className="p-4 rounded-2xl bg-[#070d1e] border border-slate-700">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">
+            <div className="p-4 rounded-2xl bg-[#070d1e] border border-slate-500">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-200 mb-1">
                 Durum
               </div>
-              <div className="text-sm font-black text-emerald-400 flex items-center gap-2">
+              <div className="text-sm font-black text-emerald-300 flex items-center gap-2">
                 <i className="fa-solid fa-circle-check" />
                 {project.statusBadge}
               </div>
@@ -136,18 +136,18 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             <h4 className="text-sm font-black uppercase tracking-wider text-blue-300 mb-2">
               Proje Kapsamı &amp; Mühendislik Detayları
             </h4>
-            <p className="text-sm text-slate-300 leading-relaxed">{project.description}</p>
+            <p className="text-sm text-slate-100 leading-relaxed">{project.description}</p>
           </div>
 
           {project.highlights.length > 0 && (
             <div className="space-y-2.5">
-              <h4 className="text-xs font-black uppercase tracking-wider text-slate-400">
+              <h4 className="text-xs font-black uppercase tracking-wider text-slate-200">
                 Teknik Öne Çıkanlar
               </h4>
               <ul className="space-y-2">
                 {project.highlights.map((hl, i) => (
                   <li key={i} className="flex items-start gap-2.5 text-sm text-slate-200">
-                    <i className="fa-solid fa-check text-emerald-400 mt-1" />
+                    <i className="fa-solid fa-check text-emerald-300 mt-1" />
                     <span>{hl}</span>
                   </li>
                 ))}
@@ -157,7 +157,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
 
           {/* Footer Actions */}
           <div className="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
-            <div className="text-xs text-slate-400 font-semibold">
+            <div className="text-xs text-slate-200 font-semibold">
               İşveren: <span className="text-slate-200">{project.client}</span>
             </div>
             <div className="flex flex-wrap items-center gap-3">

@@ -36,25 +36,25 @@ export const HizmetDetayPage: React.FC = () => {
         />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <nav aria-label="İçerik Yolu" className="text-xs font-bold text-slate-300 flex items-center gap-2 flex-wrap">
-            <Link to="/" className="hover:text-[#F7941D] transition">
+            <Link to="/" className="hover:text-[#FFB347] transition">
               Ana Sayfa
             </Link>
             <span>/</span>
-            <Link to="/hizmetler" className="hover:text-[#F7941D] transition">
+            <Link to="/hizmetler" className="hover:text-[#FFB347] transition">
               Faaliyet Alanları
             </Link>
             <span>/</span>
-            <span className="text-[#F7941D]">{route.navLabel}</span>
+            <span className="text-[#FFB347]">{route.navLabel}</span>
           </nav>
 
           <div className="flex flex-wrap items-center gap-3">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#F7941D] text-xs font-black uppercase tracking-widest">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/35 text-[#FFB347] text-xs font-black uppercase tracking-widest">
               <i className={serviceCatalogItem?.icon || 'fa-solid fa-screwdriver-wrench'} />
               <span>{serviceCatalogItem?.badge || route.heroBadge}</span>
             </div>
             {serviceCatalogItem?.count && (
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F25C05]/20 border border-[#F25C05]/40 text-white text-xs font-mono font-bold">
-                <i className="fa-solid fa-layer-group text-[#F7941D]" />
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#B83D00]/40 border border-[#FFB347]/60 text-white text-xs font-mono font-bold">
+                <i className="fa-solid fa-layer-group text-[#FFB347]" />
                 <span>{serviceCatalogItem.count}</span>
               </span>
             )}
@@ -74,7 +74,7 @@ export const HizmetDetayPage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-8">
             {route.image && (
-              <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-white">
+              <div className="rounded-3xl overflow-hidden border border-slate-300 shadow-lg bg-white">
                 <img
                   src={route.image}
                   alt={route.ogImageAlt || route.h1}
@@ -85,7 +85,7 @@ export const HizmetDetayPage: React.FC = () => {
             )}
 
             {serviceCatalogItem && (
-              <div className="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-5">
+              <div className="p-8 rounded-3xl bg-white border border-slate-300 shadow-sm space-y-5">
                 <div className="flex items-center gap-3">
                   <div
                     className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${serviceCatalogItem.color} text-white flex items-center justify-center text-xl shadow-md shrink-0`}
@@ -93,10 +93,10 @@ export const HizmetDetayPage: React.FC = () => {
                     <i className={serviceCatalogItem.icon} />
                   </div>
                   <div>
-                    <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-[#F25C05] block">
+                    <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-[#9A3412] block">
                       MÜHENDİSLİK &amp; UYGULAMA DETAYI
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-black text-[#042A53]">
+                    <h2 className="text-xl sm:text-2xl font-black text-[#021B36]">
                       {serviceCatalogItem.title}
                     </h2>
                   </div>
@@ -106,19 +106,19 @@ export const HizmetDetayPage: React.FC = () => {
                   {serviceCatalogItem.shortDesc}
                 </p>
 
-                <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 text-slate-700 text-sm leading-relaxed">
+                <div className="p-5 rounded-2xl bg-slate-50 border border-slate-300 text-slate-700 text-sm leading-relaxed">
                   {serviceCatalogItem.detailedText}
                 </div>
 
                 {serviceCatalogItem.bullets.length > 0 && (
                   <div className="space-y-3 pt-2">
-                    <h3 className="text-sm font-black uppercase tracking-wider text-[#042A53]">
+                    <h3 className="text-sm font-black uppercase tracking-wider text-[#021B36]">
                       Teknik Standartlar &amp; Şartname Uyumu
                     </h3>
                     <ul className="space-y-2.5">
                       {serviceCatalogItem.bullets.map((bullet, idx) => (
-                        <li key={idx} className="flex items-start gap-2.5 text-sm text-[#042A53] font-medium leading-relaxed">
-                          <i className="fa-solid fa-circle-check text-[#F25C05] mt-1 shrink-0" />
+                        <li key={idx} className="flex items-start gap-2.5 text-sm text-[#021B36] font-medium leading-relaxed">
+                          <i className="fa-solid fa-circle-check text-[#9A3412] mt-1 shrink-0" />
                           <span>{bullet}</span>
                         </li>
                       ))}
@@ -127,12 +127,12 @@ export const HizmetDetayPage: React.FC = () => {
                 )}
 
                 {serviceCatalogItem.items.length > 0 && (
-                  <div className="space-y-3 pt-4 border-t border-slate-200">
+                  <div className="space-y-3 pt-4 border-t border-slate-300">
                     <div className="flex items-center justify-between gap-2">
-                      <h3 className="text-xs font-black uppercase tracking-widest text-[#042A53]">
+                      <h3 className="text-xs font-black uppercase tracking-widest text-[#021B36]">
                         Kapsamdaki İmalat ve Taahhüt Kalemleri
                       </h3>
-                      <span className="text-xs font-mono font-bold text-slate-500">
+                      <span className="text-xs font-mono font-bold text-slate-700">
                         {serviceCatalogItem.items.length} Kalem
                       </span>
                     </div>
@@ -140,7 +140,7 @@ export const HizmetDetayPage: React.FC = () => {
                       {serviceCatalogItem.items.map((item, idx) => (
                         <div
                           key={idx}
-                          className="bg-slate-50 border border-slate-200/90 hover:border-[#F25C05] rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2 transition"
+                          className="bg-slate-50 border border-slate-300 hover:border-[#C2410C] rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2 transition"
                         >
                           <i className="fa-solid fa-check text-emerald-600 text-[10px] shrink-0" />
                           <span>{item}</span>
@@ -153,14 +153,14 @@ export const HizmetDetayPage: React.FC = () => {
             )}
 
             {route.highlights && route.highlights.length > 0 && (
-              <div className="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-4">
-                <h2 className="text-xl sm:text-2xl font-black text-[#042A53]">
+              <div className="p-8 rounded-3xl bg-white border border-slate-300 shadow-sm space-y-4">
+                <h2 className="text-xl sm:text-2xl font-black text-[#021B36]">
                   Öne Çıkan Disiplin Avantajları
                 </h2>
                 <ul className="space-y-3">
                   {route.highlights.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
-                      <i className="fa-solid fa-award text-[#F25C05] mt-1 shrink-0" />
+                      <i className="fa-solid fa-award text-[#9A3412] mt-1 shrink-0" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -169,13 +169,13 @@ export const HizmetDetayPage: React.FC = () => {
             )}
 
             {(route.sections || []).map((sec, idx) => (
-              <div key={idx} className="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-4">
-                <h2 className="text-xl sm:text-2xl font-black text-[#042A53]">{sec.heading}</h2>
-                <p className="text-sm text-slate-600 leading-relaxed">{sec.summary}</p>
+              <div key={idx} className="p-8 rounded-3xl bg-white border border-slate-300 shadow-sm space-y-4">
+                <h2 className="text-xl sm:text-2xl font-black text-[#021B36]">{sec.heading}</h2>
+                <p className="text-sm text-slate-700 leading-relaxed">{sec.summary}</p>
                 <ul className="space-y-2.5">
                   {sec.bullets.map((b, bi) => (
                     <li key={bi} className="flex items-start gap-2.5 text-sm text-slate-700">
-                      <i className="fa-solid fa-angle-right text-[#F25C05] mt-1 shrink-0" />
+                      <i className="fa-solid fa-angle-right text-[#9A3412] mt-1 shrink-0" />
                       <span>{b}</span>
                     </li>
                   ))}
@@ -186,7 +186,7 @@ export const HizmetDetayPage: React.FC = () => {
 
           <aside className="lg:col-span-5 space-y-6">
             <div className="p-7 rounded-3xl bg-[#042A53] text-white shadow-xl space-y-4 border border-[#063a73]">
-              <div className="text-xs font-black uppercase tracking-widest text-[#F7941D]">
+              <div className="text-xs font-black uppercase tracking-widest text-[#FFB347]">
                 Teknik Keşif &amp; Teklif
               </div>
               <h2 className="text-2xl font-black text-white">Projeniz İçin Teklif Alın</h2>
@@ -197,45 +197,45 @@ export const HizmetDetayPage: React.FC = () => {
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
                 <Link
                   to={`/iletisim?hizmet=${encodeURIComponent(serviceCatalogItem?.title || route.navLabel)}`}
-                  className="flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F7941D] to-[#F25C05] hover:brightness-110 text-white font-black text-sm px-5 py-3.5 rounded-xl shadow-md transition"
+                  className="flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#D14800] to-[#9A3412] hover:brightness-110 text-white font-black text-sm px-5 py-3.5 rounded-xl shadow-md transition"
                 >
                   <span>Teklif Formu</span>
                   <i className="fa-solid fa-arrow-right" />
                 </Link>
                 <a
                   href={`tel:${SEO_SITE.phoneHref}`}
-                  className="flex-1 inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-black text-sm px-5 py-3.5 rounded-xl border border-white/20 transition"
+                  className="flex-1 inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-black text-sm px-5 py-3.5 rounded-xl border border-white/35 transition"
                 >
-                  <i className="fa-solid fa-phone text-[#F7941D]" />
+                  <i className="fa-solid fa-phone text-[#FFB347]" />
                   <span>{SEO_SITE.phoneDisplay}</span>
                 </a>
               </div>
             </div>
 
             {related.length > 0 && (
-              <div className="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-3">
-                <h3 className="text-xs font-black uppercase tracking-widest text-[#F25C05]">
+              <div className="p-6 rounded-3xl bg-white border border-slate-300 shadow-sm space-y-3">
+                <h3 className="text-xs font-black uppercase tracking-widest text-[#9A3412]">
                   İlgili Referans Projeler &amp; Disiplinler
                 </h3>
                 {related.map((rel) => rel && (
                   <Link
                     key={rel.path}
                     to={rel.path}
-                    className="block p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#F25C05] transition space-y-1"
+                    className="block p-4 rounded-2xl bg-slate-50 border border-slate-300 hover:border-[#C2410C] transition space-y-1"
                   >
-                    <div className="text-sm font-black text-[#042A53]">{rel.navLabel}</div>
-                    <p className="text-xs text-slate-600 line-clamp-2">{rel.description}</p>
+                    <div className="text-sm font-black text-[#021B36]">{rel.navLabel}</div>
+                    <p className="text-xs text-slate-700 line-clamp-2">{rel.description}</p>
                   </Link>
                 ))}
               </div>
             )}
 
-            <div className="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-3">
+            <div className="p-6 rounded-3xl bg-white border border-slate-300 shadow-sm space-y-3">
               <div className="flex items-center justify-between">
-                <h3 className="text-xs font-black uppercase tracking-widest text-[#042A53]">
+                <h3 className="text-xs font-black uppercase tracking-widest text-[#021B36]">
                   Diğer Faaliyet Alanları
                 </h3>
-                <Link to="/hizmetler" className="text-xs font-bold text-[#F25C05] hover:underline">
+                <Link to="/hizmetler" className="text-xs font-bold text-[#9A3412] hover:underline">
                   Tümü ({otherServices.length + 1})
                 </Link>
               </div>
@@ -244,10 +244,10 @@ export const HizmetDetayPage: React.FC = () => {
                   <Link
                     key={srv.path}
                     to={srv.path}
-                    className="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-[#0068C9] hover:text-[#0068C9] text-sm font-bold text-[#042A53] transition"
+                    className="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-300 hover:border-[#004A94] hover:text-[#004A94] text-sm font-bold text-[#021B36] transition"
                   >
                     <span>{srv.navLabel}</span>
-                    <i className="fa-solid fa-chevron-right text-xs text-[#F25C05]" />
+                    <i className="fa-solid fa-chevron-right text-xs text-[#9A3412]" />
                   </Link>
                 ))}
               </div>

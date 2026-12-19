@@ -5,8 +5,12 @@
 @layer base {
   html {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    background-color: #030712;
+    background-color: #021226;
     color: #ffffff;
+  }
+  :focus-visible {
+    outline: 2px solid #f7941d;
+    outline-offset: 2px;
   }
 }
 
@@ -145,7 +149,7 @@
 .erp-workspace[data-erp-theme="light"] main .text-slate-300,
 .erp-workspace[data-erp-theme="light"] aside .text-slate-300,
 .erp-workspace[data-erp-theme="light"] main .text-slate-400 {
-  color: #475569;
+  color: #334155;
 }
 .erp-workspace[data-erp-theme="light"] main .bg-blue-600,
 .erp-workspace[data-erp-theme="light"] main .bg-blue-600 *,
@@ -161,21 +165,21 @@
 .erp-workspace[data-erp-theme="light"] main .border-slate-700,
 .erp-workspace[data-erp-theme="light"] main .border-slate-800,
 .erp-workspace[data-erp-theme="light"] main .divide-slate-800 > * + * {
-  border-color: #e2e8f0;
+  border-color: #cbd5e1;
 }
 
 /* Kuzey Denizi Architectural Patterns & 6-Second Entrance Intro Keyframes */
 .blueprint-grid-light {
   background-image:
-    linear-gradient(to right, rgba(4, 42, 83, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(4, 42, 83, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(4, 42, 83, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(4, 42, 83, 0.075) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
 .blueprint-grid-dark {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.09) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 

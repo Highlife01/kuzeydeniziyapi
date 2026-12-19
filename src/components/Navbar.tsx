@@ -39,36 +39,36 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
   return (
     <>
       {/* Top Utility Bar */}
-      <div className="bg-[#021B36] py-2.5 border-b border-[#042A53] hidden md:block relative z-50 text-slate-200">
+      <div className="bg-[#011329] py-2.5 border-b border-slate-600/50 hidden md:block relative z-50 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 text-xs font-semibold">
           <div className="flex items-center gap-4 xl:gap-6 shrink-0">
             <span className="flex items-center gap-2 whitespace-nowrap">
-              <i className="fa-solid fa-location-dot text-[#F7941D]" />
+              <i className="fa-solid fa-location-dot text-[#FFB347]" />
               Çukurova / ADANA
             </span>
             <a
               href="tel:+905336779109"
-              className="flex items-center gap-2 hover:text-[#F7941D] transition whitespace-nowrap"
+              className="flex items-center gap-2 hover:text-[#FFB347] transition whitespace-nowrap"
             >
-              <i className="fa-solid fa-phone text-[#F7941D]" />
+              <i className="fa-solid fa-phone text-[#FFB347]" />
               +90 533 677 91 09
             </a>
             <a
               href="mailto:info@kuzeydenizinsaat.com.tr"
-              className="flex items-center gap-2 hover:text-white transition whitespace-nowrap"
+              className="flex items-center gap-2 hover:text-sky-200 transition whitespace-nowrap"
             >
-              <i className="fa-solid fa-envelope text-[#0068C9]" />
+              <i className="fa-solid fa-envelope text-sky-300" />
               info@kuzeydenizinsaat.com.tr
             </a>
           </div>
           <div className="flex items-center gap-4 shrink-0">
-            <span className="hidden xl:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#042A53] border border-[#0068C9]/50 text-sky-200 font-bold whitespace-nowrap">
-              <i className="fa-solid fa-shield-halved text-[#F7941D]" />
+            <span className="hidden xl:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#042A53] border border-sky-300/50 text-sky-100 font-bold whitespace-nowrap">
+              <i className="fa-solid fa-shield-halved text-[#FFB347]" />
               www.kuzeydenizinsaat.com.tr
             </span>
-            <span className="hidden xl:inline-block h-3.5 w-px bg-slate-700" />
-            <span className="flex items-center gap-1.5 text-slate-300 whitespace-nowrap">
-              <i className="fa-regular fa-clock text-[#F7941D]" />
+            <span className="hidden xl:inline-block h-3.5 w-px bg-slate-400" />
+            <span className="flex items-center gap-1.5 text-slate-100 whitespace-nowrap">
+              <i className="fa-regular fa-clock text-[#FFB347]" />
               Pzt - Cmt: 08:30 - 18:30
             </span>
           </div>
@@ -80,7 +80,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
         id="navbar"
         className={`${
           isHome ? 'fixed top-0 md:top-[41px] left-0 right-0' : 'sticky top-0'
-        } z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm transition-all`}
+        } z-50 bg-white backdrop-blur-xl border-b-2 border-slate-300 shadow-sm transition-all`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-2 xl:gap-4 h-20">
@@ -102,8 +102,8 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
                     to={item.to}
                     className={`px-3.5 xl:px-4 py-2 rounded-xl text-xs xl:text-sm font-bold whitespace-nowrap transition ${
                       active
-                        ? 'bg-[#E6F1FB] text-[#0068C9] shadow-sm'
-                        : 'text-[#042A53] hover:text-[#F25C05] hover:bg-slate-50'
+                        ? 'bg-[#DCEBFB] text-[#032347] border border-[#0057AD]/40 shadow-sm'
+                        : 'text-[#021B36] hover:text-[#9A3412] hover:bg-slate-100'
                     }`}
                   >
                     {item.label}
@@ -129,7 +129,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
               </Link>
               <Link
                 to="/iletisim"
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#F7941D] to-[#F25C05] hover:brightness-110 text-white font-extrabold text-xs xl:text-sm px-4 xl:px-5 py-2.5 xl:py-3 rounded-xl shadow-lg shadow-orange-500/25 whitespace-nowrap transform hover:scale-[1.02] transition"
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#D14800] to-[#9A3412] hover:brightness-110 text-white font-extrabold text-xs xl:text-sm px-4 xl:px-5 py-2.5 xl:py-3 rounded-xl shadow-lg shadow-orange-900/30 whitespace-nowrap transform hover:scale-[1.02] transition"
               >
                 <i className="fa-solid fa-paper-plane" />
                 <span className="hidden xl:inline">Teklif &amp; Keşif Al</span>
@@ -156,7 +156,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
                 type="button"
                 onClick={() => setMobileOpen((prev) => !prev)}
                 aria-label="Menüyü Aç/Kapat"
-                className="p-2.5 rounded-xl bg-slate-100 border border-slate-200 text-[#042A53] hover:bg-[#E6F1FB] transition"
+                className="p-2.5 rounded-xl bg-slate-100 border-2 border-slate-300 text-[#021B36] hover:bg-[#DCEBFB] transition"
               >
                 <i className={`fa-solid ${mobileOpen ? 'fa-xmark' : 'fa-bars-staggered'} text-lg`} />
               </button>
@@ -168,7 +168,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
         {mobileOpen && (
           <div
             id="mobile-menu"
-            className="lg:hidden bg-white border-t border-slate-200 px-6 pt-4 pb-6 space-y-2.5 shadow-2xl"
+            className="lg:hidden bg-white border-t-2 border-slate-300 px-6 pt-4 pb-6 space-y-2.5 shadow-2xl"
           >
             {navLinks.map((item) => (
               <Link
@@ -176,8 +176,8 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
                 to={item.to}
                 className={`block px-4 py-3 rounded-xl font-bold text-sm transition ${
                   isActive(item.to)
-                    ? 'bg-[#E6F1FB] text-[#0068C9]'
-                    : 'text-[#042A53] hover:bg-slate-50'
+                    ? 'bg-[#DCEBFB] text-[#032347] border border-[#0057AD]/40'
+                    : 'text-[#021B36] hover:bg-slate-100'
                 }`}
               >
                 {item.label}
@@ -189,14 +189,14 @@ export const Navbar: React.FC<NavbarProps> = ({ isHome = false }) => {
             >
               <span>Yönetim Dashboard&apos;u</span>
               {unreadCount > 0 && (
-                <span className="px-2 py-0.5 rounded-full bg-[#F25C05] text-white text-xs font-black">
+                <span className="px-2 py-0.5 rounded-full bg-[#B83D00] text-white text-xs font-black">
                   {unreadCount} Yeni Mesaj
                 </span>
               )}
             </Link>
             <Link
               to="/iletisim"
-              className="block text-center bg-gradient-to-r from-[#F7941D] to-[#F25C05] text-white font-black py-3.5 rounded-xl shadow-lg"
+              className="block text-center bg-gradient-to-r from-[#D14800] to-[#9A3412] text-white font-black py-3.5 rounded-xl shadow-lg"
             >
               Hemen Teklif Alın
             </Link>
